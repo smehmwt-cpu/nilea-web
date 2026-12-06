@@ -1,611 +1,455 @@
 <!DOCTYPE html>
-<html lang="tr" dir="ltr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="tr" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nilea — Ege Zeytinyağı</title>
-<meta name="description" content="Nilea: Ege'deki kendi zeytinliklerimizden, kendi fabrikamızda sıkılan natürel sızma zeytinyağı.">
+<meta name="description" content="Nilea: Ege'deki kendi zeytinliklerimizden natürel sızma zeytinyağı. 2026 İlk Hasat Özel Seri.">
 <link rel="icon" href="mark.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: sakin, güneşli, el işi; bir Ege zeytinyağı evi.
-   IDEA: şişenin etiketi — zeytin yeşili mürekkep, altın damla; site kısa bir hasat defteri gibi açılır.
-   PICTURE: Nilea'nın kendi fotoğrafları; açılışta kıyıda iki şişe, tam ekran.
-   COLOUR/TYPE: zeytin yeşili #2f3a0c, derin #161c06, kireç beyazı #f7f5ee, altın #c99a2e. Marcellus + Jost (Kiril: Cormorant, Arapça: Noto Naskh).
-   LAYOUT: açılış → ürünler → zeytinlik/hikâye → koyu fabrika şeridi → toptan → galeri şeridi → iletişimli alt bilgi. */
-:root{color-scheme:light;--olive:#2f3a0c;--deep:#161c06;--ink:#1d2408;--paper:#f7f5ee;--paper2:#eeeadb;--gold:#c99a2e;--gold2:#e2bd5a;--muted:#5d6446;--line:rgba(47,58,12,.16);--red:#9b3b22;--hf:Marcellus,'Cormorant Garamond',Georgia,serif;--bf:Jost,system-ui,sans-serif}
+:root{--night:#161a11;--night2:#1E2318;--olive:#3F4A2C;--linen:#EFE8DA;--paper:#F5F1E8;--gold:#B08D3E;--goldL:#D9C48F;--ink:#22261b;--mute:#6b6b5e;--red:#9b3b22;--w:1240px;--sec:clamp(72px,10vw,148px);--hf:Lora,Georgia,serif;--bf:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
 html[lang=ar]{--hf:'Noto Naskh Arabic',serif;--bf:'Noto Naskh Arabic',system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:110px}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 var(--bf);overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--hf);font-weight:400;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:.01em}
-html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-weight:600;line-height:1.3}
-img{display:block;max-width:100%}
-a{color:inherit}
-.wrap{max-width:1260px;margin:0 auto;padding:0 max(5vw,20px)}
-.band{padding:clamp(60px,8vw,112px) 0}
-.eyebrow{font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:var(--gold)}
-html[lang=ar] .eyebrow{letter-spacing:0;font-size:14px}
-h2.t{font-size:clamp(34px,4.4vw,58px);color:var(--olive);margin-top:12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:48px;padding:0 24px;border:1px solid currentColor;background:none;color:inherit;font:500 14px/1 var(--bf);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
-html[lang=ar] .btn{letter-spacing:0;font-size:15px}
-.btn.solid{background:var(--gold);border-color:var(--gold);color:var(--deep)}
-.btn.solid:hover{background:var(--gold2);border-color:var(--gold2)}
-.btn.dark{background:var(--olive);border-color:var(--olive);color:var(--paper)}
-.btn.dark:hover{background:var(--deep)}
-.btn[disabled]{opacity:.45;cursor:not-allowed}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--bf);-webkit-font-smoothing:antialiased}
+img{display:block}a{color:inherit}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+.eyebrow{font:500 12px/1.3 var(--bf);letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+html[lang=ar] .eyebrow,html[lang=ar] .link,html[lang=ar] nav{letter-spacing:0}
+.dark .eyebrow{color:var(--goldL)}
+h1,h2,h3{font-family:var(--hf);font-weight:400;margin:0;text-wrap:balance}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-weight:600;line-height:1.35}
+h1{font-size:clamp(46px,7.4vw,112px);line-height:.98;letter-spacing:-.01em}
+h2{font-size:clamp(38px,5vw,68px);line-height:1.04}
+h3{font-size:clamp(24px,2.2vw,32px);line-height:1.15}
+p{margin:0;max-width:34em}
+.link{display:inline-flex;align-items:center;gap:12px;font:500 14px var(--bf);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:14px 0;border-bottom:1px solid currentColor;background:none;border-top:0;border-inline:0;color:inherit;cursor:pointer}
+.link span{transition:transform .3s cubic-bezier(.2,.8,.2,1)}.link:hover span{transform:translateX(6px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border:1px solid currentColor;background:none;color:inherit;font:500 13px var(--bf);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;text-decoration:none;transition:background .3s,color .3s}
+.btn.dark{background:var(--night2);border-color:var(--night2);color:var(--linen)}.btn.dark:hover{background:var(--olive)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#fff}.btn.gold:hover{background:#9a7a33}
+.btn[disabled]{opacity:.4;cursor:not-allowed}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.m{background:linear-gradient(135deg,#3a4612,#1b2207)}
-img.m{object-fit:cover;width:100%;height:100%}
-img.m:not([src]){visibility:hidden}
-.rv{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
-.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-</style>
-</head>
-<body>
+[data-r]{will-change:transform,opacity}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}[data-r]{transform:none!important;opacity:1!important}}
 
-<style>
-.nav{position:fixed;inset:0 0 auto;z-index:40;color:#fff;transition:background .4s,color .4s,box-shadow .4s}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;direction:ltr}
-.brand img{width:54px}
-.brand span{font:21px Marcellus,serif;letter-spacing:.32em}
-.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
-.nav ul a{text-decoration:none;font-size:13.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.92}
-html[lang=ar] .nav ul a{letter-spacing:0;font-size:15px}
-.nav ul a:hover{color:var(--gold2)}
-.navr{display:flex;align-items:center;gap:4px}
-.icon{width:46px;height:46px;display:grid;place-items:center;background:none;border:0;color:inherit;cursor:pointer;position:relative}
+header{position:fixed;inset:0 0 auto 0;height:84px;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 clamp(20px,4vw,48px);color:var(--linen);transition:background .4s,color .4s,height .4s}
+header.solid{background:rgba(245,241,232,.96);color:var(--ink);height:72px;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+header .logo{height:46px;width:auto}
+header .logo.d{display:none}header.solid .logo.w{display:none}header.solid .logo.d{display:block}
+nav{display:flex;gap:clamp(16px,2.4vw,34px);font:500 13px var(--bf);letter-spacing:.12em;text-transform:uppercase}
+nav a{text-decoration:none;opacity:.9;padding:12px 0}
+.hr{display:flex;align-items:center;gap:6px}
+.lang{appearance:none;background:none;border:1px solid currentColor;color:inherit;font:500 12px Inter;letter-spacing:.1em;height:34px;padding:0 9px;cursor:pointer}
+.lang option{color:#22261b}
+.icon{width:44px;height:44px;display:grid;place-items:center;background:none;border:0;color:inherit;cursor:pointer;position:relative}
 .icon svg{width:22px;height:22px}
-.cnt{position:absolute;top:5px;inset-inline-end:3px;min-width:18px;height:18px;border-radius:9px;background:var(--gold);color:var(--deep);font:600 11px/18px Jost;text-align:center;padding:0 4px}
-.cnt:empty{display:none}
-.lang{appearance:none;background:none;border:1px solid currentColor;color:inherit;font:500 13px Jost;letter-spacing:.1em;height:36px;padding:0 10px;cursor:pointer;opacity:.9}
-.lang option{color:#1d2408}
-.nav.solid{background:rgba(247,245,238,.96);color:var(--olive);box-shadow:0 1px 0 var(--line);backdrop-filter:blur(8px)}
-.burger{display:none}
-.mnav{position:fixed;inset:0;z-index:60;background:var(--deep);color:var(--paper);display:flex;flex-direction:column;justify-content:center;padding:0 9vw;gap:6px;transform:translateY(-100%);transition:transform .6s cubic-bezier(.7,0,.2,1)}
-.mnav.open{transform:none}
-.mnav a{font:clamp(34px,9vw,52px)/1.3 var(--hf);text-decoration:none}
-.mnav .x{position:absolute;top:14px;inset-inline-end:14px}
-@media(max-width:960px){.nav ul{display:none}.burger{display:grid}.brand img{width:44px}.brand span{font-size:18px;letter-spacing:.26em}}
-</style>
-<style>
-.ship{position:fixed;inset:0 0 auto;z-index:45;height:32px;background:var(--gold);color:var(--deep);overflow:hidden;white-space:nowrap;font:500 12.5px/32px var(--bf);letter-spacing:.14em;text-transform:uppercase}
-html[lang=ar] .ship{letter-spacing:0;font-size:14px}
-.ship div{display:inline-flex;gap:34px;padding-inline-end:34px;animation:mq 40s linear infinite}
-html[dir=rtl] .ship div{animation-name:mqr}
-.ship i{font-style:normal;opacity:.6}
-@keyframes mq{to{transform:translateX(-100%)}}@keyframes mqr{to{transform:translateX(100%)}}
-.nav{top:32px!important}
-</style>
-<div class="ship" role="note"><div id="sh1"></div><div id="sh2" aria-hidden="true"></div></div>
-<header class="nav" id="nav">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="Nilea"><img src="mark.png" alt=""><span>NILEA</span></a>
-    <ul>
-      <li><a href="#urunler" data-t="n1">Ürünler</a></li>
-      <li><a href="#hikaye" data-t="n2">Zeytinliklerimiz</a></li>
-      <li><a href="#toptan" data-t="n3">Toptan satış</a></li>
-      <li><a href="#galeri" data-t="n4">Galeri</a></li>
-      <li><a href="#iletisim" data-t="n5">İletişim</a></li>
-    </ul>
-    <div class="navr">
-      <select class="lang" id="lang" aria-label="Dil / Language"><option value="tr">TR</option><option value="en">EN</option><option value="de">DE</option><option value="ru">RU</option><option value="ar">AR</option></select>
-      <button class="icon" id="cartBtn" aria-label="Sepet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="cnt" id="cnt"></span></button>
-      <button class="icon burger" id="burger" aria-label="Menü"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h18M3 16h18"/></svg></button>
-    </div>
-  </div>
-</header>
-<nav class="mnav" id="mnav" aria-label="Menü">
-  <button class="icon x" id="mclose" aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
-  <a href="#urunler" data-t="n1">Ürünler</a><a href="#hikaye" data-t="n2">Zeytinliklerimiz</a><a href="#toptan" data-t="n3">Toptan satış</a><a href="#galeri" data-t="n4">Galeri</a><a href="#iletisim" data-t="n5">İletişim</a>
-</nav>
+.cnt{position:absolute;top:4px;inset-inline-end:2px;min-width:18px;height:18px;border-radius:9px;background:var(--gold);color:#fff;font:600 11px/18px Inter;text-align:center;padding:0 4px}.cnt:empty{display:none}
+.menuBtn{display:none}
+#mnav{position:fixed;inset:0;z-index:45;background:var(--night);display:flex;flex-direction:column;justify-content:center;gap:18px;padding:0 28px}
+#mnav[hidden]{display:none!important}
+#mnav a{font-family:var(--hf);font-size:38px;color:var(--linen);text-decoration:none}
+header.open{color:var(--linen);background:transparent;box-shadow:none}header.open .logo.w{display:block}header.open .logo.d{display:none}
+@media(max-width:900px){nav{display:none}.menuBtn{display:grid}}
+</style></head>
+<body>
+<header id="hd"><a href="#hero" aria-label="Nilea"><img class="logo w" src="logo-light.png" alt="Nilea"><img class="logo d" src="logo.png" alt="Nilea"></a>
+<nav><a href="#collection" data-t="n1">Koleksiyon</a><a href="#origin" data-t="n2">Hikâye</a><a href="#table" data-t="n3">Sofrada</a><a href="#toptan" data-t="n4">Toptan</a><a href="#contact" data-t="n5">İletişim</a></nav>
+<div class="hr"><select class="lang" id="lang" aria-label="Dil / Language"><option value="tr">TR</option><option value="en">EN</option><option value="de">DE</option><option value="ru">RU</option><option value="ar">AR</option></select>
+<button class="icon" id="cartBtn" aria-label="Sepet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="cnt" id="cnt"></span></button>
+<button class="icon menuBtn" aria-expanded="false" aria-controls="mnav" aria-label="Menü"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h18M3 16h18"/></svg></button></div></header>
+<div id="mnav" hidden><a href="#collection" data-t="n1">Koleksiyon</a><a href="#origin" data-t="n2">Hikâye</a><a href="#table" data-t="n3">Sofrada</a><a href="#toptan" data-t="n4">Toptan</a><a href="#contact" data-t="n5">İletişim</a></div>
 
-<style>
-.hero{position:relative;height:92svh;min-height:560px;color:#fff;overflow:hidden;background:var(--deep)}
-.hero .bg{position:absolute;inset:0}
-.hero .bg img{animation:kb 22s ease-out both;object-position:75% center}
-@keyframes kb{from{transform:scale(1.1)}to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,14,3,.82),rgba(10,14,3,.5) 40%,rgba(10,14,3,0) 70%),linear-gradient(180deg,rgba(10,14,3,.5),rgba(10,14,3,0) 25%,rgba(10,14,3,0) 60%,rgba(10,14,3,.55))}
-html[dir=rtl] .hero::after{background:linear-gradient(270deg,rgba(10,14,3,.82),rgba(10,14,3,.5) 40%,rgba(10,14,3,0) 70%),linear-gradient(180deg,rgba(10,14,3,.5),rgba(10,14,3,0) 25%,rgba(10,14,3,0) 60%,rgba(10,14,3,.55))}
-html[dir=rtl] .hero .bg img{object-position:25% center}
-.hero .in{position:absolute;z-index:2;left:0;right:0;bottom:clamp(30px,7vh,80px)}
-.hero h1{font-size:clamp(44px,7vw,104px);max-width:11ch;margin-top:14px}
-.hero h1 em{font:italic 500 1.02em 'Cormorant Garamond',serif;color:var(--gold2)}
-html[lang=ar] .hero h1 em{font:600 1em 'Noto Naskh Arabic',serif}
-.hero p{max-width:44ch;font-size:clamp(16px,1.35vw,19px);opacity:.92;margin:20px 0 28px}
-.hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap}
-.seal{width:128px;height:128px;border-radius:50%;border:1px solid rgba(255,255,255,.55);display:grid;place-items:center;text-align:center;font:12px/1.25 var(--bf);letter-spacing:.16em;text-transform:uppercase;flex:none;padding:10px}
-.seal b{display:block;font:400 24px/1.05 var(--hf);letter-spacing:.04em;margin:4px 0;text-transform:none}
-@media(max-width:600px){.seal{width:100px;height:100px;font-size:10px}.seal b{font-size:19px}.hero .bg img{object-position:68% center}.hero::after{background:linear-gradient(180deg,rgba(10,14,3,.45),rgba(10,14,3,.2) 35%,rgba(10,14,3,.86))!important}}
-</style>
 <main id="home">
-<section class="hero" id="top">
-  <div class="bg"><img class="m" data-m="hero" alt="Nilea"></div>
-  <div class="in wrap">
-    <div class="row">
-      <div>
-        <div class="eyebrow">Aegean Botanical Crafts</div>
-        <h1 data-th="h1">Ege'nin ilk hasadı, <em>şişede.</em></h1>
-        <p data-t="hp">Memecik, Ayvalık ve Gemlik zeytinlerinden; kendi zeytinliklerimizde toplanıp kendi fabrikamızda sıkılan natürel sızma zeytinyağı.</p>
-        <a class="btn solid" href="#urunler"><span data-t="hc">Ürünleri keşfet</span></a>
-      </div>
-      <div class="seal"><span>2026<b data-t="s1">İlk Hasat</b><span data-t="s2">Özel Seri</span></span></div>
-    </div>
+<style>
+#hero{position:relative;height:100vh;min-height:640px;background:var(--night);color:var(--linen);overflow:hidden}
+#hero .bg{position:absolute;inset:-4%;background:url(hero_bg.jpg) center/cover;will-change:transform}
+#hero .veil{position:absolute;inset:0;background:radial-gradient(70% 80% at 68% 50%,rgba(22,26,17,0) 0%,rgba(22,26,17,.55) 60%,rgba(22,26,17,.92) 100%),linear-gradient(180deg,rgba(22,26,17,.5),rgba(22,26,17,0) 30%,rgba(22,26,17,.65))}
+#heroSpin{position:absolute;inset-inline-end:6vw;top:9vh;width:min(46vw,640px);height:84vh}
+#hero .txt{position:absolute;inset-inline-start:clamp(20px,5vw,72px);bottom:clamp(40px,9vh,96px);max-width:min(760px,56vw)}
+#hero h1{margin:20px 0 26px}#hero h1 i{color:var(--goldL)}
+html[lang=ar] #hero h1 i{font-style:normal}
+#hero p{color:#d9d4c4;margin-bottom:22px}
+html[dir=rtl] .scrollHint{right:auto;left:clamp(20px,4vw,48px)}
+.scrollHint{position:absolute;right:clamp(20px,4vw,48px);bottom:36px;font:500 11px Inter;letter-spacing:.22em;color:#bdb8a8;writing-mode:vertical-rl}
+@media(max-width:860px){#heroSpin{inset-inline-end:auto;left:50%;transform:translateX(-50%);top:11vh;width:86vw;height:42vh}#hero .txt{max-width:none;inset-inline-end:20px}}
+</style>
+<section id="hero">
+  <div class="bg" id="heroBg"></div><div class="veil"></div>
+  <canvas id="heroSpin" aria-label="Nilea Özel Seri"></canvas>
+  <div class="txt">
+    <div class="eyebrow" data-t="eb">2026 İlk Hasat · Özel Seri</div>
+    <h1 data-th="h1">Ege’den sofraya,<br><i>damla damla.</i></h1>
+    <p data-t="hp">Memecik, Ayvalık ve Gemlik zeytinlerinden natürel sızma zeytinyağı.</p>
+    <a class="link" href="#collection"><b style="font-weight:500" data-t="hc">Koleksiyonu keşfet</b> <span>→</span></a>
+  </div>
+  <div class="scrollHint" data-t="hint">KAYDIRIN</div>
+</section>
+
+<style>
+#story{position:relative;height:420vh;background:var(--linen)}
+#story .stick{position:sticky;top:0;height:100vh;overflow:hidden}
+#storySpin{position:absolute;left:50%;top:6vh;width:min(40vw,560px);height:88vh;transform:translateX(-50%)}
+#story .head{position:absolute;inset-inline-start:clamp(20px,5vw,72px);top:clamp(96px,14vh,140px);max-width:420px}
+.callout{position:absolute;width:min(30vw,380px);opacity:0}
+.callout .ln{height:1px;background:var(--gold);width:90px;margin:0 0 18px;transform-origin:left}
+.callout.r .ln{margin-left:auto;transform-origin:right}
+.callout h3{margin-bottom:10px;color:var(--night2)}.callout p{color:var(--mute);font-size:16px}
+#c1{left:clamp(20px,6vw,96px);top:48vh}#c2{right:clamp(20px,6vw,96px);top:30vh;text-align:right}#c3{left:clamp(20px,6vw,96px);top:56vh}#c4{right:clamp(20px,6vw,96px);top:54vh;text-align:right}
+.prog{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);display:flex;gap:10px}
+.prog i{width:36px;height:2px;background:rgba(34,38,27,.18);position:relative;overflow:hidden}
+.prog i b{position:absolute;inset:0;background:var(--olive);transform-origin:left;transform:scaleX(0)}
+@media(max-width:860px){#storySpin{width:78vw;height:44vh;top:27vh}#story .head{top:96px;inset-inline-end:20px}.callout{width:auto;left:20px!important;right:20px!important;top:auto!important;bottom:70px;text-align:start!important;background:rgba(239,232,218,.92);padding:16px}.callout.r .ln{margin-left:0}}
+</style>
+<section id="story">
+  <div class="stick">
+    <div class="head"><div class="eyebrow" data-t="se">Şişeyi tanıyın</div><h2 style="margin-top:16px;font-size:clamp(32px,3.6vw,52px)" data-t="sh">Etiketteki her satır bir hikâye.</h2></div>
+    <canvas id="storySpin" aria-hidden="true"></canvas>
+    <div class="callout" id="c1"><div class="ln"></div><h3 data-t="eb">2026 İlk Hasat · Özel Seri</h3><p data-t="c1">Etiketin üzerindeki ibare: sezonun ilk hasadından ayrılmış özel bir seri.</p></div>
+    <div class="callout r" id="c2"><div class="ln"></div><h3 data-t="c2h">Memecik · Ayvalık · Gemlik</h3><p data-t="c2">Üç Ege zeytin çeşidi, tek şişede.</p></div>
+    <div class="callout" id="c3"><div class="ln"></div><h3 data-t="c3h">Ağaç ve kadın</h3><p data-t="c3">Nilea amblemi: köklerinden dallarına bir zeytin ağacı.</p></div>
+    <div class="callout r" id="c4"><div class="ln"></div><h3 data-t="c4h">Natürel sızma zeytinyağı</h3><p data-t="c4">Koyu cam şişede, sofraya hazır.</p></div>
+    <div class="prog"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
   </div>
 </section>
 
 <style>
-.shop .head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
-.shop .head p{max-width:42ch;color:var(--muted);margin:0}
-.plist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,32px)}
-.pc{display:flex;flex-direction:column;position:relative}
-.pimg{aspect-ratio:4/5;overflow:hidden;background:var(--paper2);position:relative}
-.pimg img{transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
-.pc:hover .pimg img{transform:scale(1.05)}
-.vol{direction:ltr;position:absolute;top:12px;inset-inline-start:12px;background:var(--paper);color:var(--olive);font:400 17px Marcellus;padding:6px 12px}
-.pc.sold .pimg img{filter:grayscale(.85);opacity:.65}
-.soldtag{position:absolute;inset:auto 0 0 0;background:var(--red);color:#fff;text-align:center;font:600 13px var(--bf);letter-spacing:.2em;text-transform:uppercase;padding:9px}
-.pc h3{font-size:clamp(22px,2vw,27px);color:var(--olive);margin-top:16px}
-.pc .sub{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:4px}
-html[lang=ar] .pc .sub{letter-spacing:0}
-.pc p{margin:8px 0 14px;color:#3b4224;font-size:15.5px;flex:1}
-.prow{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:14px;margin-bottom:12px}
-.price{font:400 28px/1 Marcellus;color:var(--ink);white-space:nowrap;direction:ltr}
-.price s{font:15px Jost;color:var(--muted);margin-inline-end:8px}
-.price.na{font:500 13px var(--bf);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.chip{display:inline-flex;align-items:center;gap:7px;font:500 12.5px var(--bf);letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
-html[lang=ar] .chip{letter-spacing:0;font-size:14px}
-.chip::before{content:"";width:8px;height:8px;border-radius:50%;background:#5b8a2a}
-.chip.az::before{background:var(--gold)}
-.chip.yok{color:var(--red)}.chip.yok::before{background:var(--red)}
-.buy{display:flex;gap:8px}
-.qty{display:flex;align-items:center;border:1px solid var(--line);flex:none;direction:ltr}
-.qty button{width:38px;height:46px;border:0;background:none;font-size:18px;cursor:pointer;color:var(--ink)}
-.qty input{width:34px;height:46px;border:0;background:none;text-align:center;font:16px Jost;color:var(--ink);-moz-appearance:textfield}
+#origin{padding:var(--sec) 0;background:var(--paper)}
+#origin .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:center}
+#origin .ph{height:min(46vh,440px);overflow:hidden}
+#origin .ph div{height:115%;background:url(drone_13.jpg) center/cover;will-change:transform}
+#origin h2{margin:18px 0 28px}#origin p+p{margin-top:16px}
+.cap{font:400 12px var(--bf);color:var(--mute);margin-top:12px}
+@media(max-width:860px){#origin .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="origin"><div class="wrap grid">
+  <div><div class="eyebrow" data-r data-t="n2">Hikâye</div><h2 data-r data-t="oh">Her şişe, bir bahçeden başlar.</h2>
+    <p data-r data-t="o1">Nilea’nın hikâyesi Ege’de, denize bakan zeytinliklerde başlar ve sofrada tamamlanır.</p>
+    <p data-r data-t="o2">Zeytinlerimiz fabrikamıza ait bu bahçelerden gelir; bakımını ve hasadını kendi ekibimiz yapar.</p></div>
+  <div data-r><div class="ph"><div id="originImg"></div></div><div class="cap" data-t="ocap">Zeytinliğimiz, Ege kıyısı</div></div>
+</div></section>
+
+<style>
+#collection{padding:var(--sec) 0;background:var(--paper);border-top:1px solid rgba(34,38,27,.1)}
+#collection .top{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:clamp(32px,5vw,64px)}
+.rows{border-top:1px solid rgba(34,38,27,.18)}
+.row{position:relative;display:grid;grid-template-columns:minmax(0,3.4fr) minmax(0,3fr) minmax(0,2.2fr) auto;gap:24px;align-items:center;padding:26px 0;border-bottom:1px solid rgba(34,38,27,.18)}
+.row::before{content:"";position:absolute;inset:0 -24px;background:var(--night2);transform:scaleY(0);transform-origin:bottom;transition:transform .5s cubic-bezier(.2,.8,.2,1);z-index:0}
+.row>*{position:relative;z-index:1;transition:color .4s}
+.row h3{font-size:clamp(26px,3vw,40px)}
+.row .f{display:block;font:500 12px var(--bf);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}
+html[lang=ar] .row .f{letter-spacing:0}
+.row .d{color:var(--mute);font-size:15px}
+.pr{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.price{font:400 28px/1 Lora,serif;white-space:nowrap;direction:ltr}
+.price s{font:14px Inter;color:var(--mute);margin-inline-end:6px}
+.price.na{font:500 12px var(--bf);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.chip{display:inline-flex;align-items:center;gap:7px;font:500 11.5px var(--bf);letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.chip::before{content:"";width:7px;height:7px;border-radius:50%;background:#5b8a2a}
+.chip.az::before{background:var(--gold)}.chip.yok{color:var(--red)}.chip.yok::before{background:var(--red)}
+.buy{display:flex;gap:8px;align-items:center}
+.qty{display:flex;align-items:center;border:1px solid rgba(34,38,27,.25);direction:ltr}
+.qty button{width:36px;height:44px;border:0;background:none;font-size:17px;cursor:pointer;color:inherit}
+.qty input{width:30px;height:44px;border:0;background:none;text-align:center;font:16px Inter;color:inherit;-moz-appearance:textfield}
 .qty input::-webkit-inner-spin-button{display:none}
-.buy .btn{flex:1;padding:0 12px}
-.shipnote{margin:22px 0 0;color:var(--muted);font-size:14.5px}
-@media(max-width:900px){.plist{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.plist{grid-template-columns:1fr}.pimg{aspect-ratio:4/3.6}}
+.row.on::before{transform:scaleY(1)}
+.row.on h3,.row.on .price,.row.on .qty{color:var(--linen)}.row.on .f,.row.on .d,.row.on .price s{color:#c9c4b3}.row.on .qty{border-color:rgba(239,232,218,.35)}
+.row.on .btn.dark{background:var(--gold);border-color:var(--gold)}
+.row.sold h3{opacity:.55}
+.rthumb{display:none}
+#hoverImg{position:fixed;left:0;top:0;width:220px;height:300px;pointer-events:none;z-index:40;opacity:0;transition:opacity .35s;display:flex;align-items:flex-end;justify-content:center}
+#hoverImg img{max-height:100%;max-width:100%;object-fit:contain;filter:drop-shadow(0 30px 30px rgba(0,0,0,.45))}
+@media(max-width:860px){.row{grid-template-columns:72px minmax(0,1fr);gap:14px 16px}.row::before{display:none}.rthumb{display:flex;grid-row:1 / span 4;grid-column:1;height:110px;align-items:flex-end;justify-content:center}.rthumb img{max-height:100%;max-width:100%;object-fit:contain}.pr{flex-direction:row;align-items:center;justify-content:space-between;width:100%}.row>div:not(.rthumb){grid-column:2}}
+@media (hover:none){#hoverImg{display:none}}
 </style>
-<section class="shop band" id="urunler">
-  <div class="wrap">
-    <div class="head rv">
-      <div><div class="eyebrow" data-t="pe">Ürünler</div><h2 class="t" data-t="ph">Bu sezonun şişeleri</h2></div>
-      <p data-t="pp">Fiyatlar ve stok durumu güncel. Sepetinizi oluşturun, siparişi WhatsApp'tan tek dokunuşla gönderin.</p>
-    </div>
-    <div class="plist" id="plist"></div>
-    <p class="shipnote" id="shipnote"></p>
+<section id="collection"><div class="wrap">
+  <div class="top"><div><div class="eyebrow" data-r data-t="n1">Koleksiyon</div><h2 data-r style="margin-top:16px" data-t="kh">Nilea ailesi</h2></div><p data-r style="color:var(--mute)" data-t="kp">Aynı zeytinyağı, sofraya ve kullanıma göre farklı ambalajlar.</p></div>
+  <div class="rows" id="rows"></div>
+</div></section>
+<div id="hoverImg"><img alt=""></div>
+
+<style>
+#family{position:relative;background:var(--night);color:var(--linen);padding:var(--sec) 0 40px;overflow:hidden}
+#family .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+#family .top p{color:#c9c4b3;justify-self:end}
+.shelf{position:relative;height:min(64vh,600px);margin-top:clamp(40px,6vw,80px);perspective:1200px;direction:ltr}
+.shelf .floor{position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,#2a2f22,#1a1e14)}
+.shelf .glow{position:absolute;left:50%;bottom:20%;width:70%;height:60%;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(217,196,143,.18),rgba(217,196,143,0))}
+.prod{position:absolute;bottom:16%;display:flex;flex-direction:column;align-items:center;will-change:transform}
+.prod img{filter:drop-shadow(0 24px 18px rgba(0,0,0,.55))}
+.prod span{margin-top:18px;font:500 12px var(--bf);letter-spacing:.14em;text-transform:uppercase;color:#bdb8a8;white-space:nowrap}
+@media(max-width:860px){#family .top{grid-template-columns:minmax(0,1fr)}#family .top p{justify-self:start}.shelf{height:46vh}}
+</style>
+<section id="family" class="dark">
+  <div class="wrap top"><div><div class="eyebrow" data-r data-t="fe">Ürün ailesi</div><h2 data-r style="margin-top:16px" data-th="fh">Bir zeytin ağacı,<br>beş farklı sofra.</h2></div><p data-r data-t="fp">Cam şişeden tenekeye, aynı Ege bahçesinin ürünü.</p></div>
+  <div class="shelf" id="shelf"><div class="floor"></div><div class="glow"></div></div>
+</section>
+
+<style>
+#table{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh;background:var(--linen)}
+#table .img{overflow:hidden;position:relative}
+#table .img div{position:absolute;inset:-6% 0;background:url(fr535.jpg) 52% 70%/cover;will-change:transform}
+#table .txt{padding:var(--sec) clamp(24px,6vw,96px);display:flex;flex-direction:column;justify-content:center}
+#table h2{margin:18px 0 40px}
+.rec{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding:22px 0;border-top:1px solid rgba(34,38,27,.18)}
+.rec:last-child{border-bottom:1px solid rgba(34,38,27,.18)}
+.rec b{font:500 13px var(--bf);letter-spacing:.14em;text-transform:uppercase;color:var(--olive);padding-top:6px}
+.rec span{font-family:var(--hf);font-size:24px;line-height:1.3}
+@media(max-width:860px){#table{grid-template-columns:minmax(0,1fr)}#table .img{height:60vh}.rec{grid-template-columns:90px minmax(0,1fr)}}
+</style>
+<section id="table">
+  <div class="img"><div id="tableImg"></div></div>
+  <div class="txt">
+    <div class="eyebrow" data-r data-t="n3">Sofrada</div>
+    <h2 data-r data-th="th">Birkaç damla,<br>gündelik bir ritüel.</h2>
+    <div class="rec" data-r><b data-t="r1b">Kahvaltı</b><span data-t="r1">Bir dilim ekmek, bir tutam tuz, birkaç damla Nilea.</span></div>
+    <div class="rec" data-r><b data-t="r2b">Salata</b><span data-t="r2">Son dokunuş olarak, çiğ ve sade.</span></div>
+    <div class="rec" data-r><b data-t="r3b">Akşam</b><span data-t="r3">Fırından çıkan sebzelerin üzerine.</span></div>
   </div>
 </section>
 
 <style>
-.story{background:var(--paper2)}
-.story .g{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,6vw,90px);align-items:center}
-.col{position:relative;padding-bottom:12%}
-.col .a{aspect-ratio:5/4;overflow:hidden}
-.col .b{position:absolute;width:42%;aspect-ratio:3/4;inset-inline-end:-4%;bottom:0;overflow:hidden;border:8px solid var(--paper2)}
-.story p{color:#3b4224;margin:18px 0 0;max-width:52ch}
-.vars{list-style:none;padding:0;margin:26px 0 0;border-top:1px solid var(--line)}
-.vars li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
-.vars b{font:400 20px var(--hf);color:var(--olive)}
-.vars span{color:var(--muted);text-align:end}
-@media(max-width:820px){.story .g{grid-template-columns:1fr}}
+#gallery{padding:var(--sec) 0;background:var(--paper);overflow:hidden}
+.strip{display:flex;gap:24px;margin-top:clamp(32px,5vw,56px);padding-left:clamp(20px,5vw,72px);will-change:transform;direction:ltr}
+.strip figure{margin:0;flex:0 0 auto}
+.strip .im{height:min(60vh,520px);background-size:cover;background-position:center}
+.strip figcaption{font:400 12px var(--bf);color:var(--mute);margin-top:12px}
 </style>
-<section class="story band" id="hikaye">
-  <div class="wrap g">
-    <div class="col rv"><div class="a"><img class="m" data-m="grove1" alt=""></div><div class="b"><img class="m" data-m="label" alt=""></div></div>
-    <div class="rv">
-      <div class="eyebrow" data-t="ze">Zeytinliklerimiz</div>
-      <h2 class="t" data-t="zh">Ağaçlarımız fabrikamızın bahçesi.</h2>
-      <p data-t="z1">Nilea, Ege'de kendi zeytinlikleri ve kendi fabrikası olan bir zeytinyağı evinin markası. Şişelerimizdeki zeytinler fabrikamıza ait zeytinliklerden gelir; bakımını, budamasını ve hasadını kendi ekibimiz yapar.</p>
-      <p data-t="z2">Etiketteki ağaç ve kadın figürü bu bağın simgesi: toprağına kök salmış bir zeytin ağacı ve onu büyüten Ege insanı.</p>
-      <ul class="vars">
-        <li><b data-t="vm">Memecik</b><span data-t="vmd">Ege'nin yerli çeşidi</span></li>
-        <li><b data-t="va">Ayvalık</b><span data-t="vad">Edremit körfezinin zeytini</span></li>
-        <li><b data-t="vg">Gemlik</b><span data-t="vgd">Dolgun ve yağlı</span></li>
-      </ul>
-    </div>
+<section id="gallery">
+  <div class="wrap"><div class="eyebrow" data-r data-t="ge">Galeri</div><h2 data-r style="margin-top:16px" data-t="gh">Bahçeden kareler</h2></div>
+  <div class="strip" id="strip">
+    <figure><div class="im" style="background-image:url(bottles.jpg);width:min(46vh,420px)"></div><figcaption data-t="g1">Özel Seri, bahçede</figcaption></figure>
+    <figure><div class="im" style="background-image:url(drone_9.jpg);width:min(92vh,820px)"></div><figcaption data-t="g2">Zeytinlik</figcaption></figure>
+    <figure><div class="im" style="background-image:url(tins.jpg);width:min(52vh,470px)"></div><figcaption data-t="g3">Teneke ailesi</figcaption></figure>
+    <figure><div class="im" style="background-image:url(soap_still.jpg);width:min(84vh,760px)"></div><figcaption data-t="g4">Zeytinyağlı sabun</figcaption></figure>
+    <figure><div class="im" style="background-image:url(drone_6.jpg);width:min(92vh,820px)"></div><figcaption data-t="g5">Ege kıyısı</figcaption></figure>
   </div>
 </section>
 
 <style>
-.proc{background:var(--deep);color:var(--paper)}
-.proc .head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:30px}
-.proc h2.t{color:var(--paper)}
-.proc .head p{color:rgba(247,245,238,.72);max-width:40ch;margin:0}
-.steps{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
-.step{flex:0 0 clamp(220px,22vw,290px);scroll-snap-align:start}
-.step .ph{aspect-ratio:4/5;overflow:hidden}
-.step .ph img{transition:transform 1.1s}
-.step:hover .ph img{transform:scale(1.06)}
-.step h3{font-size:23px;margin:14px 0 6px}
-.step h3 small{font:400 14px Marcellus;color:var(--gold2);margin-inline-end:10px}
-.step p{margin:0;color:rgba(247,245,238,.72);font-size:15px}
-.ctrls{display:flex;gap:8px}
-.ctrls button{width:46px;height:46px;border:1px solid rgba(247,245,238,.35);background:none;color:var(--paper);cursor:pointer;font-size:18px}
-.ctrls button:hover{border-color:var(--gold2);color:var(--gold2)}
-html[dir=rtl] .ctrls{flex-direction:row-reverse}
+#contact{padding:var(--sec) 0;background:var(--paper);border-top:1px solid rgba(34,38,27,.1)}
+#contact .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:end}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+@media(max-width:860px){#contact .grid{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="proc band" id="fabrika">
-  <div class="wrap">
-    <div class="head rv">
-      <div><div class="eyebrow" data-t="fe">Fabrikamız</div><h2 class="t" data-t="fh">Dalından şişeye</h2></div>
-      <p data-t="fp">Zeytinliklerimizin yanı başındaki fabrikamızda her aşama tek çatı altında.</p>
-      <div class="ctrls"><button id="sp" aria-label="‹">←</button><button id="sn" aria-label="›">→</button></div>
-    </div>
-    <div class="steps" id="steps"></div>
-  </div>
-</section>
-
-<style>
-.gal{padding-top:clamp(60px,8vw,112px)}
-.gal .head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
-.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;scrollbar-color:var(--olive) transparent}
-.strip button{flex:0 0 auto;height:clamp(240px,30vw,380px);aspect-ratio:var(--r,4/5);border:0;padding:0;overflow:hidden;cursor:zoom-in;scroll-snap-align:start;background:var(--paper2)}
-.strip img{transition:transform 1.1s}
-.strip button:hover img{transform:scale(1.05)}
-.lb{position:fixed;inset:0;z-index:80;background:rgba(10,13,3,.94);display:none;align-items:center;justify-content:center}
-.lb.open{display:flex}
-.lb img{max-height:88vh;max-width:90vw;object-fit:contain}
-.lb button{position:absolute;color:#fff;background:none;border:0;font-size:26px;width:56px;height:56px;cursor:pointer}
-.lb .c{top:10px;right:10px}.lb .p{left:6px;top:50%}.lb .nx{right:6px;top:50%}
-</style>
-<section class="gal band" id="galeri">
-  <div class="wrap">
-    <div class="head rv"><div><div class="eyebrow" data-t="ge">Galeri</div><h2 class="t" data-t="gh">Kıyıdan zeytinliğe</h2></div><a class="btn" href="https://www.instagram.com/nilea.ege/" target="_blank" rel="noopener" data-t="gi">Instagram'da takip et</a></div>
-  </div>
-  <div class="wrap"><div class="strip" id="strip"></div></div>
-</section>
-<div class="lb" id="lb" role="dialog" aria-label="Galeri"><button class="c" id="lbc" aria-label="✕">✕</button><button class="p" id="lbp" aria-label="‹">←</button><img id="lbi" alt=""><button class="nx" id="lbn" aria-label="›">→</button></div>
-<style>
-.ws{padding-top:0}
-.wsban{position:relative;height:clamp(280px,44vh,420px);color:#fff;display:flex;align-items:flex-end;margin-bottom:clamp(40px,6vw,80px);background:var(--deep)}
-.wsban img{position:absolute;inset:0;object-position:center 35%}
-.wsban::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,3,.55),rgba(10,14,3,.15) 40%,rgba(10,14,3,.75))}
-.wsban .wrap{position:relative;z-index:2;width:100%;padding-bottom:34px}
-.wsban h1{font-size:clamp(42px,6vw,84px);margin-top:10px}
-.back{text-decoration:none;font-size:14px;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
-body.wsmode #home{display:none}body.wsmode #toptan{display:block}
-.ws .g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,90px);align-items:start}
-.ws p.lead{color:#3b4224;margin:18px 0 0;max-width:46ch}
-.who{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:0;border-top:1px solid var(--line)}
-.who li{padding:13px 0;border-bottom:1px solid var(--line);font:400 20px var(--hf);color:var(--olive);display:flex;gap:14px;align-items:center}
-.who li::before{content:"";width:7px;height:7px;background:var(--gold);transform:rotate(45deg);flex:none}
-.wsimg{aspect-ratio:16/9;overflow:hidden;margin-top:28px}
-form.wf{background:#fff;border:1px solid var(--line);padding:clamp(20px,3vw,36px);display:grid;gap:14px;grid-template-columns:1fr 1fr}
-.fld{display:grid;gap:6px;font-size:14px;color:var(--muted)}
-.fld.w{grid-column:1/-1}
-.fld input,.fld textarea,.fld select{font:16px var(--bf);padding:12px;border:1px solid var(--line);background:#fff;color:var(--ink);width:100%;border-radius:0}
-.wf .btn{grid-column:1/-1}
-.wf .msg{grid-column:1/-1}
-@media(max-width:820px){.ws .g{grid-template-columns:1fr}}
-@media(max-width:520px){form.wf{grid-template-columns:1fr}}
-</style>
+<section id="contact"><div class="wrap grid">
+  <div><div class="eyebrow" data-r data-t="n5">İletişim</div><h2 data-r style="margin-top:16px" data-t="ch">Sipariş ve iş birlikleri</h2></div>
+  <div data-r><p style="color:var(--mute);margin-bottom:22px" data-t="cp">Sipariş, toptan alım ve sorularınız için bize yazın.</p><div class="acts" id="cacts"></div><a class="link" href="#hero"><b style="font-weight:500" data-t="top">Başa dön</b> <span>↑</span></a></div>
+</div></section>
 </main>
-<section class="ws band" id="toptan" hidden>
-  <div class="wsban"><img class="m" data-m="people" alt=""><div class="wrap"><a class="back" href="#top" data-t="bk">← Ana sayfa</a><h1 data-t="we">Toptan satış</h1></div></div>
+
+<style>
+#toptan{display:none;background:var(--paper);min-height:100vh}
+body.ws #home{display:none}body.ws #toptan{display:block}
+.wsban{position:relative;height:clamp(300px,48vh,460px);color:var(--linen);display:flex;align-items:flex-end;background:var(--night) url(drone_6.jpg) center/cover}
+.wsban::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,26,17,.6),rgba(22,26,17,.2) 45%,rgba(22,26,17,.85))}
+.wsban .wrap{position:relative;z-index:2;width:100%;padding-bottom:40px}
+.wsban h1{font-size:clamp(46px,6vw,88px);margin-top:14px}
+.ws .g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);padding:var(--sec) 0}
+.ws p.lead{color:var(--mute);margin:20px 0 0}
+.who{list-style:none;padding:0;margin:28px 0 0;border-top:1px solid rgba(34,38,27,.18)}
+.who li{padding:14px 0;border-bottom:1px solid rgba(34,38,27,.18);font:400 21px var(--hf)}
+form.wf{background:#fff;border:1px solid rgba(34,38,27,.12);padding:clamp(20px,3vw,36px);display:grid;gap:14px;grid-template-columns:1fr 1fr;align-self:start}
+.fld{display:grid;gap:6px;font-size:14px;color:var(--mute)}.fld.w{grid-column:1/-1}
+.fld input,.fld textarea,.fld select{font:16px var(--bf);padding:12px;border:1px solid rgba(34,38,27,.2);background:#fff;color:var(--ink);width:100%;border-radius:0}
+.wf .btn,.wf .msg{grid-column:1/-1}
+.msg{font-size:14px}.msg.ok{color:#4a7a1f}.msg.err{color:var(--red)}
+@media(max-width:860px){.ws .g{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){form.wf{grid-template-columns:1fr}}
+</style>
+<section id="toptan" class="ws">
+  <div class="wsban"><div class="wrap"><a class="link" href="#hero" style="padding:8px 0"><b style="font-weight:500" data-t="bk">← Ana sayfa</b></a><h1 data-t="we">Toptan satış</h1></div></div>
   <div class="wrap g">
-    <div class="rv">
-      <h2 class="t" data-t="wh">Restoranınız, oteliniz ya da mağazanız için.</h2>
-      <p class="lead" data-t="wp">Toplu alımlarda doğrudan üreticiden fiyat veriyoruz. Formu doldurun, ihtiyacınıza göre teklifimizi iletelim.</p>
-      <ul class="who"><li data-t="w1">Restoran ve oteller</li><li data-t="w2">Şarküteri ve mağazalar</li><li data-t="w3">Kurumsal hediye</li></ul>
-    </div>
-    <form class="wf rv" id="wf" novalidate>
+    <div><h2 data-t="wh">Restoranınız, oteliniz ya da mağazanız için.</h2><p class="lead" data-t="wp">Toplu alımlarda doğrudan üreticiden fiyat veriyoruz. Formu doldurun, ihtiyacınıza göre teklifimizi iletelim.</p>
+      <ul class="who"><li data-t="w1">Restoran ve oteller</li><li data-t="w2">Şarküteri ve mağazalar</li><li data-t="w3">Kurumsal hediye</li></ul></div>
+    <form class="wf" id="wf" novalidate>
       <label class="fld"><span data-t="f1">Firma</span><input id="w_firm" autocomplete="organization"></label>
       <label class="fld"><span data-t="f2">Ad soyad</span><input id="w_name" autocomplete="name"></label>
-      <label class="fld"><span data-t="f3">Şehir / ülke</span><input id="w_city" autocomplete="address-level2"></label>
+      <label class="fld"><span data-t="f3">Şehir / ülke</span><input id="w_city"></label>
       <label class="fld"><span data-t="f4">Ürün</span><select id="w_prod"></select></label>
-      <label class="fld w"><span data-t="f5">Miktar</span><input id="w_qty" data-tp="f5p" placeholder="örn. 50 adet 1 L"></label>
+      <label class="fld w"><span data-t="f5">Miktar</span><input id="w_qty" data-tp="f5p"></label>
       <label class="fld w"><span data-t="f6">Not</span><textarea id="w_note" rows="3"></textarea></label>
-      <button class="btn dark" type="submit" data-t="fb">Teklif iste</button>
-      <div class="msg" id="wmsg" aria-live="polite"></div>
+      <button class="btn dark" type="submit" data-t="fb">Teklif iste</button><div class="msg" id="wmsg" aria-live="polite"></div>
     </form>
   </div>
 </section>
 
-
 <style>
-.foot{background:var(--olive);color:var(--paper);padding:clamp(56px,7vw,96px) 0 26px}
-.foot .top{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap;padding-bottom:clamp(40px,5vw,64px);border-bottom:1px solid rgba(247,245,238,.15);margin-bottom:40px}
-.foot .top h2{font-size:clamp(34px,4.6vw,60px);max-width:14ch}
-.foot .top p{opacity:.8;margin:12px 0 0}
-.acts{display:flex;gap:10px;flex-wrap:wrap}
-.foot .g{display:grid;grid-template-columns:minmax(0,5fr) repeat(3,minmax(0,2fr));gap:36px}
-.foot img.lg{width:min(280px,64vw)}
-.foot h4{font:500 12.5px var(--bf);letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);margin:0 0 14px}
-.foot ul{list-style:none;padding:0;margin:0;display:grid;gap:9px;font-size:15.5px}
-.foot a{text-decoration:none;opacity:.88}.foot a:hover{opacity:1;color:var(--gold2)}
-.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(247,245,238,.15);padding-top:20px;margin-top:44px;font-size:13.5px;opacity:.75}
-.lnk{background:none;border:0;color:inherit;font:inherit;cursor:pointer;text-decoration:underline;padding:0;text-align:start}
-@media(max-width:800px){.foot .g{grid-template-columns:1fr 1fr}.foot .g>div:first-child{grid-column:1/-1}}
+footer{background:var(--olive);color:var(--linen);padding:clamp(56px,8vw,110px) 0 36px}
+footer .big{width:min(70vw,620px);margin:0 0 clamp(40px,6vw,80px)}
+footer .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;font-size:14px;color:#d9d4c4;border-top:1px solid rgba(239,232,218,.2);padding-top:30px}
+footer .cols b{display:block;font:500 11px var(--bf);letter-spacing:.2em;text-transform:uppercase;color:var(--goldL);margin-bottom:12px}
+footer .cols a{text-decoration:none}footer .cols a:hover{color:var(--goldL)}
+footer .cols div{display:grid;gap:4px;align-content:start}
+footer .legal{margin-top:46px;font-size:12px;color:#b9b5a3;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:860px){footer .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<footer class="foot" id="iletisim">
-  <div class="wrap">
-    <div class="top rv"><div><h2 data-t="ch">Sofranıza Ege'den bir şişe.</h2><p data-t="cp">Sipariş ve sorularınız için bize yazın.</p></div><div class="acts" id="cacts"></div></div>
-    <div class="g">
-      <div><img class="lg" src="logo-light.png" alt="Nilea — Aegean Botanical Crafts"></div>
-      <div><h4 data-t="x1">Keşfet</h4><ul><li><a href="#urunler" data-t="n1">Ürünler</a></li><li><a href="#hikaye" data-t="n2">Zeytinliklerimiz</a></li><li><a href="#fabrika" data-t="fe">Fabrikamız</a></li><li><a href="#toptan" data-t="n3">Toptan satış</a></li></ul></div>
-      <div><h4 data-t="x2">İletişim</h4><ul id="fcontact"></ul></div>
-      <div><h4 data-t="x3">Sipariş</h4><ul><li><button class="lnk" id="fcart" data-t="x4">Sepetim</button></li><li data-t="x5">WhatsApp ile sipariş</li><li id="fship"></li></ul></div>
-    </div>
-    <div class="legal"><span>© <span id="yr"></span> Nilea · Aegean Botanical Crafts</span><span id="admslot"></span></div>
-  </div>
-</footer>
+<footer><div class="wrap">
+  <img class="big" src="logo-light.png" alt="Nilea — Aegean Botanical Crafts">
+  <div class="cols"><div id="fcol1"><b data-t="n1">Koleksiyon</b></div><div><b data-t="x2">Marka</b><a href="#origin" data-t="n2">Hikâye</a><a href="#table" data-t="n3">Sofrada</a><a href="#toptan" data-t="n4">Toptan</a></div><div><b data-t="x3">Sosyal</b><a href="https://www.instagram.com/nilea.ege/" target="_blank" rel="noopener">Instagram</a></div><div id="fcontact"><b data-t="n5">İletişim</b></div></div>
+  <div class="legal"><span>© <span id="yr"></span> Nilea · Aegean Botanical Crafts</span></div>
+</div></footer>
 
 <style>
-.drawer{position:fixed;inset:0;z-index:70;display:none}
-.drawer.open{display:block}
+.drawer{position:fixed;inset:0;z-index:70;display:none}.drawer.open{display:block}
 .drawer .sh{position:absolute;inset:0;background:rgba(10,13,3,.5)}
-.drawer .pn{position:absolute;top:0;bottom:0;inset-inline-end:0;width:min(460px,100%);background:var(--paper);display:flex;flex-direction:column;animation:sl .45s cubic-bezier(.2,.7,.2,1)}
-@keyframes sl{from{transform:translateX(100%)}}
-html[dir=rtl] .drawer .pn{animation-name:slr}@keyframes slr{from{transform:translateX(-100%)}}
-.pn .ph{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;border-bottom:1px solid var(--line)}
-.pn .ph h3{font-size:25px;color:var(--olive)}
+.drawer .pn{position:absolute;top:0;bottom:0;inset-inline-end:0;width:min(440px,100%);background:var(--paper);display:flex;flex-direction:column}
+.pn .ph{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;border-bottom:1px solid rgba(34,38,27,.12)}
+.pn .ph h3{font-size:26px}
 .pn .bd{flex:1;overflow:auto;padding:6px 22px}
-.pn .ft{border-top:1px solid var(--line);padding:16px 22px;display:grid;gap:10px}
-.ci{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
-.ci .t{aspect-ratio:1;overflow:hidden;background:var(--paper2)}
-.ci b{font:400 17px var(--hf);color:var(--olive);display:block}
-.ci small{color:var(--muted)}
-.ci .rm{background:none;border:0;color:var(--muted);cursor:pointer;text-decoration:underline;font:13px var(--bf);padding:6px 0}
-.ci .pr{direction:ltr;white-space:nowrap}
-.tot{display:flex;justify-content:space-between;font:400 22px Marcellus}
-.empty{padding:40px 0;color:var(--muted)}
-.note{font-size:13.5px;color:var(--muted)}
-.msg{font-size:14px;padding:4px 0}.msg.ok{color:#4a7a1f}.msg.err{color:var(--red)}
+.pn .ft{border-top:1px solid rgba(34,38,27,.12);padding:16px 22px;display:grid;gap:10px}
+.ci{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(34,38,27,.12)}
+.ci .t{height:70px;display:flex;align-items:flex-end;justify-content:center}.ci .t img{max-height:100%;max-width:100%;object-fit:contain}
+.ci b{font:400 18px var(--hf);display:block}.ci small{color:var(--mute)}
+.ci .rm{background:none;border:0;color:var(--mute);cursor:pointer;text-decoration:underline;font:13px var(--bf);padding:6px 0}
+.ci .p{direction:ltr;white-space:nowrap}
+.tot{display:flex;justify-content:space-between;font:400 22px Lora,serif}
+.empty{padding:40px 0;color:var(--mute)}
 </style>
-<div class="drawer" id="cart" role="dialog" aria-label="Sepet">
-  <div class="sh" data-close></div>
-  <div class="pn">
-    <div class="ph"><h3 data-t="k1">Sepetiniz</h3><button class="icon" data-close aria-label="✕">✕</button></div>
-    <div class="bd" id="cartBody"></div>
-    <div class="ft" id="cartFoot"></div>
-  </div>
-</div>
-
-<style>
-.adm{direction:ltr}
-.adm .pn{width:min(760px,100%);right:0;left:auto}
-.tabs{display:flex;gap:4px;padding:0 22px;border-bottom:1px solid var(--line);overflow-x:auto}
-.tabs button{border:0;background:none;padding:14px;font:500 14px Jost;cursor:pointer;color:var(--muted);border-bottom:2px solid transparent;white-space:nowrap}
-.tabs button.on{color:var(--olive);border-color:var(--gold)}
-.ap{display:grid;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);font-family:Jost,sans-serif}
-.ap .r{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.ap .r2{display:grid;grid-template-columns:2fr 1fr;gap:10px}
-.ap .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.ap .top b{font:400 20px Marcellus;color:var(--olive)}
-.stk{display:flex;gap:6px;flex-wrap:wrap}
-.stk button{border:1px solid var(--line);background:#fff;padding:10px 12px;font:500 13px Jost;cursor:pointer;min-height:44px}
-.stk button.on.var{background:#5b8a2a;color:#fff;border-color:#5b8a2a}
-.stk button.on.az{background:var(--gold);color:var(--deep);border-color:var(--gold)}
-.stk button.on.yok{background:var(--red);color:#fff;border-color:var(--red)}
-.mini{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.mini .btn{min-height:42px;padding:0 16px;font-size:12.5px}
-.btn.del{color:var(--red)}
-.thumbpick{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:6px;max-height:180px;overflow:auto;border:1px solid var(--line);padding:6px;background:#fff}
-.thumbpick>span{grid-column:1/-1}
-.thumbpick button{border:2px solid transparent;padding:0;aspect-ratio:1;overflow:hidden;cursor:pointer;background:var(--paper2)}
-.thumbpick button.on{border-color:var(--gold)}
-@media(max-width:560px){.ap .r,.ap .r2{grid-template-columns:1fr 1fr}}
-</style>
-<div class="drawer adm" id="adm" role="dialog" aria-label="Yönetim paneli">
-  <div class="sh" data-close></div>
-  <div class="pn">
-    <div class="ph"><h3>Yönetim</h3><button class="icon" data-close aria-label="Kapat">✕</button></div>
-    <div class="tabs" id="atabs"><button data-t-no data-tab="p" class="on">Ürünler ve fiyatlar</button><button data-tab="s">İletişim ayarları</button><button data-tab="m">Medya</button></div>
-    <div class="bd" id="admBody"></div>
-  </div>
-</div>
+<div class="drawer" id="cart" role="dialog" aria-label="Sepet"><div class="sh" data-close></div><div class="pn">
+  <div class="ph"><h3 data-t="k1">Sepetiniz</h3><button class="icon" data-close aria-label="✕">✕</button></div>
+  <div class="bd" id="cartBody"></div><div class="ft" id="cartFoot"></div></div></div>
 
 <script>
 {
 const $=s=>document.querySelector(s);
 const esc=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const okUrl=u=>typeof u==='string'&&(u.startsWith('https://')||u.startsWith('/_blob/'));
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),ss=(a,b,x)=>{const k=clamp((x-a)/(b-a),0,1);return k*k*(3-2*k)};
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/* ---------- translations ---------- */
+/* ---------------- dil ---------------- */
 const T={
-tr:{bk:'← Ana sayfa',sh:['Tüm siparişlerde kargo ücretsiz','2026 İlk Hasat Özel Seri','Kendi zeytinliklerimizden'],card:'Kartla satın al',n1:'Ürünler',n2:'Zeytinliklerimiz',n3:'Toptan satış',n4:'Galeri',n5:'İletişim',h1:"Ege'nin ilk hasadı, <em>şişede.</em>",hp:'Memecik, Ayvalık ve Gemlik zeytinlerinden; kendi zeytinliklerimizde toplanıp kendi fabrikamızda sıkılan natürel sızma zeytinyağı.',hc:'Ürünleri keşfet',s1:'İlk Hasat',s2:'Özel Seri',pe:'Ürünler',ph:'Bu sezonun şişeleri',pp:"Fiyatlar ve stok durumu güncel. Sepetinizi oluşturun, siparişi WhatsApp'tan tek dokunuşla gönderin.",in:'Stokta var',low:'Son ürünler',out:'Tükendi',ask:'Fiyat için yazın',add:'Sepete ekle',ze:'Zeytinliklerimiz',zh:'Ağaçlarımız fabrikamızın bahçesi.',z1:"Nilea, Ege'de kendi zeytinlikleri ve kendi fabrikası olan bir zeytinyağı evinin markası. Şişelerimizdeki zeytinler fabrikamıza ait zeytinliklerden gelir; bakımını, budamasını ve hasadını kendi ekibimiz yapar.",z2:'Etiketteki ağaç ve kadın figürü bu bağın simgesi: toprağına kök salmış bir zeytin ağacı ve onu büyüten Ege insanı.',vm:'Memecik',vmd:"Ege'nin yerli çeşidi",va:'Ayvalık',vad:'Edremit körfezinin zeytini',vg:'Gemlik',vgd:'Dolgun ve yağlı',fe:'Fabrikamız',fh:'Dalından şişeye',fp:'Zeytinliklerimizin yanı başındaki fabrikamızda her aşama tek çatı altında.',st:[['Hasat','Zeytinler kendi zeytinliklerimizde dalından toplanır.'],['Eleme','Yaprak ve dal elekte ayrılır.'],['Yıkama','Zeytinler bantta yıkanıp sıkıma hazırlanır.'],['Sıkım','Eski preslerin mirasıyla bugünün makineleri yan yana.'],['Ayrıştırma','Yağ, separatörde sudan ve posadan ayrılır.'],['Şişeleme','Her şişe Nilea etiketiyle özenle kapatılır.']],we:'Toptan satış',wh:'Restoranınız, oteliniz ya da mağazanız için.',wp:'Toplu alımlarda doğrudan üreticiden fiyat veriyoruz. Formu doldurun, ihtiyacınıza göre teklifimizi iletelim.',w1:'Restoran ve oteller',w2:'Şarküteri ve mağazalar',w3:'Kurumsal hediye',f1:'Firma',f2:'Ad soyad',f3:'Şehir / ülke',f4:'Ürün',f5:'Miktar',f5p:'örn. 50 adet 1 L',f6:'Not',fb:'Teklif iste',fall:'Tüm ürünler',wq:'Merhaba Nilea, toptan alım için teklif almak istiyorum.',wcopy:"Talep metni kopyalandı. Instagram'dan bize gönderebilirsiniz.",wneed:'Lütfen firma ya da ad ve miktar yazın.',ge:'Galeri',gh:'Kıyıdan zeytinliğe',gi:"Instagram'da takip et",ch:"Sofranıza Ege'den bir şişe.",cp:'Sipariş ve sorularınız için bize yazın.',x1:'Keşfet',x2:'İletişim',x3:'Sipariş',x4:'Sepetim',x5:'WhatsApp ile sipariş',k1:'Sepetiniz',kE:'Sepetiniz boş.',kB:'Ürünlere dön',kT:'Toplam',kN:'Ad soyad (isteğe bağlı)',kA:'Teslimat adresi (isteğe bağlı)',kW:'WhatsApp ile sipariş ver',kC:'Siparişi kopyala',kI:"Instagram'dan mesaj gönder",kOk:'Sipariş metni kopyalandı.',kR:'Kaldır',pcs:'adet',pa:'Fiyat sorulacak',oi:'Merhaba Nilea, sipariş vermek istiyorum:',ship:'Tüm siparişlerde kargo ücretsizdir; siparişleriniz özenle paketlenir.',tel:'Tel',loc:'tr-TR'},
-en:{bk:'← Home',sh:['Free shipping on all orders','2026 First Harvest Special Edition','From our own groves'],card:'Buy by card',n1:'Products',n2:'Our groves',n3:'Wholesale',n4:'Gallery',n5:'Contact',h1:"The Aegean's first harvest, <em>bottled.</em>",hp:'Extra virgin olive oil from Memecik, Ayvalık and Gemlik olives, picked in our own groves and pressed in our own mill.',hc:'Shop the oil',s1:'First Harvest',s2:'Special Edition',pe:'Products',ph:"This season's oil",pp:'Prices and stock are always up to date. Fill your basket and send the order via WhatsApp in one tap.',in:'In stock',low:'Few left',out:'Sold out',ask:'Ask for price',add:'Add to basket',ze:'Our groves',zh:'Our trees grow beside our mill.',z1:'Nilea is the brand of an Aegean olive oil house with its own groves and its own mill. Every olive in our bottles comes from groves owned by our factory, tended, pruned and harvested by our own team.',z2:'The tree and woman on our label stand for this bond: an olive tree rooted in its soil, and the Aegean people who raise it.',vm:'Memecik',vmd:'Native Aegean variety',va:'Ayvalık',vad:'Olive of the Edremit Gulf',vg:'Gemlik',vgd:'Plump and rich in oil',fe:'Our mill',fh:'From branch to bottle',fp:'Every step happens under one roof, in our mill beside the groves.',st:[['Harvest','Olives are picked from the branch in our own groves.'],['Sorting','Leaves and twigs are sieved out.'],['Washing','Olives are washed on the belt, ready for pressing.'],['Pressing',"Today's machines work beside the legacy of old presses."],['Separation','The separator parts the oil from water and pulp.'],['Bottling','Each bottle is sealed with care under the Nilea label.']],we:'Wholesale',wh:'For your restaurant, hotel or shop.',wp:"We quote directly from the producer for bulk orders. Fill in the form and we'll send an offer for your needs.",w1:'Restaurants & hotels',w2:'Delis & shops',w3:'Corporate gifts',f1:'Company',f2:'Name',f3:'City / country',f4:'Product',f5:'Quantity',f5p:'e.g. 50 × 1 L',f6:'Note',fb:'Request a quote',fall:'All products',wq:"Hello Nilea, I'd like a wholesale quote.",wcopy:'Request copied — send it to us on Instagram.',wneed:'Please enter a company or name and a quantity.',ge:'Gallery',gh:'From the coast to the grove',gi:'Follow on Instagram',ch:'A bottle of the Aegean for your table.',cp:'Write to us for orders and questions.',x1:'Explore',x2:'Contact',x3:'Orders',x4:'My basket',x5:'Order via WhatsApp',k1:'Your basket',kE:'Your basket is empty.',kB:'Back to products',kT:'Total',kN:'Name (optional)',kA:'Delivery address (optional)',kW:'Order via WhatsApp',kC:'Copy order',kI:'Message us on Instagram',kOk:'Order copied.',kR:'Remove',pcs:'pcs',pa:'Price on request',oi:"Hello Nilea, I'd like to order:",ship:'Shipping is free on all orders, carefully packed.',tel:'Tel',loc:'en-GB'},
-de:{bk:'← Startseite',sh:['Kostenloser Versand für alle Bestellungen','Sonderedition Erste Ernte 2026','Aus unseren eigenen Hainen'],card:'Mit Karte kaufen',n1:'Produkte',n2:'Unsere Haine',n3:'Großhandel',n4:'Galerie',n5:'Kontakt',h1:'Die erste Ernte der Ägäis, <em>in der Flasche.</em>',hp:'Natives Olivenöl extra aus Memecik-, Ayvalık- und Gemlik-Oliven – geerntet in unseren eigenen Hainen, gepresst in unserer eigenen Ölmühle.',hc:'Zu den Produkten',s1:'Erste Ernte',s2:'Sonderedition',pe:'Produkte',ph:'Die Öle dieser Saison',pp:'Preise und Bestand sind immer aktuell. Warenkorb füllen und die Bestellung mit einem Tipp per WhatsApp senden.',in:'Auf Lager',low:'Nur noch wenige',out:'Ausverkauft',ask:'Preis auf Anfrage',add:'In den Warenkorb',ze:'Unsere Haine',zh:'Unsere Bäume wachsen neben unserer Mühle.',z1:'Nilea ist die Marke eines ägäischen Olivenölhauses mit eigenen Hainen und eigener Ölmühle. Jede Olive in unseren Flaschen stammt aus Hainen, die unserer Mühle gehören – gepflegt, beschnitten und geerntet von unserem eigenen Team.',z2:'Baum und Frau auf unserem Etikett stehen für diese Verbindung: ein im Boden verwurzelter Olivenbaum und die Menschen der Ägäis, die ihn großziehen.',vm:'Memecik',vmd:'Heimische ägäische Sorte',va:'Ayvalık',vad:'Olive vom Golf von Edremit',vg:'Gemlik',vgd:'Prall und ölreich',fe:'Unsere Mühle',fh:'Vom Zweig in die Flasche',fp:'Jeder Schritt unter einem Dach – in unserer Mühle direkt neben den Hainen.',st:[['Ernte','Die Oliven werden in unseren eigenen Hainen vom Zweig gepflückt.'],['Sieben','Blätter und Zweige werden ausgesiebt.'],['Waschen','Die Oliven werden auf dem Band gewaschen und für die Pressung vorbereitet.'],['Pressen','Moderne Maschinen neben dem Erbe der alten Pressen.'],['Trennen','Der Separator trennt das Öl von Wasser und Trester.'],['Abfüllen','Jede Flasche wird sorgfältig verschlossen und mit Nilea etikettiert.']],we:'Großhandel',wh:'Für Ihr Restaurant, Hotel oder Geschäft.',wp:'Für Großmengen erhalten Sie Preise direkt vom Erzeuger. Füllen Sie das Formular aus, und wir senden Ihnen ein passendes Angebot.',w1:'Restaurants & Hotels',w2:'Feinkost & Läden',w3:'Firmengeschenke',f1:'Firma',f2:'Name',f3:'Stadt / Land',f4:'Produkt',f5:'Menge',f5p:'z. B. 50 × 1 L',f6:'Nachricht',fb:'Angebot anfordern',fall:'Alle Produkte',wq:'Hallo Nilea, ich hätte gern ein Großhandelsangebot.',wcopy:'Anfrage kopiert – senden Sie sie uns über Instagram.',wneed:'Bitte Firma oder Name und Menge angeben.',ge:'Galerie',gh:'Von der Küste zum Hain',gi:'Auf Instagram folgen',ch:'Eine Flasche Ägäis für Ihren Tisch.',cp:'Schreiben Sie uns für Bestellungen und Fragen.',x1:'Entdecken',x2:'Kontakt',x3:'Bestellung',x4:'Warenkorb',x5:'Bestellung per WhatsApp',k1:'Ihr Warenkorb',kE:'Ihr Warenkorb ist leer.',kB:'Zu den Produkten',kT:'Summe',kN:'Name (optional)',kA:'Lieferadresse (optional)',kW:'Per WhatsApp bestellen',kC:'Bestellung kopieren',kI:'Nachricht auf Instagram',kOk:'Bestellung kopiert.',kR:'Entfernen',pcs:'Stk.',pa:'Preis auf Anfrage',oi:'Hallo Nilea, ich möchte bestellen:',ship:'Versand kostenlos für alle Bestellungen, sorgfältig verpackt.',tel:'Tel.',loc:'de-DE'},
-ru:{bk:'← Главная',sh:['Бесплатная доставка всех заказов','Особая серия первого урожая 2026','Из наших собственных рощ'],card:'Купить картой',n1:'Продукция',n2:'Наши рощи',n3:'Опт',n4:'Галерея',n5:'Контакты',h1:'Первый урожай Эгейского моря — <em>в бутылке.</em>',hp:'Оливковое масло extra virgin из оливок сортов Мемеджик, Айвалык и Гемлик — собранных в наших рощах и отжатых на нашем собственном заводе.',hc:'К продукции',s1:'Первый урожай',s2:'Особая серия',pe:'Продукция',ph:'Масло этого сезона',pp:'Цены и наличие всегда актуальны. Соберите корзину и отправьте заказ в WhatsApp одним касанием.',in:'В наличии',low:'Осталось мало',out:'Нет в наличии',ask:'Цена по запросу',add:'В корзину',ze:'Наши рощи',zh:'Наши деревья растут рядом с нашим заводом.',z1:'Nilea — марка эгейского дома оливкового масла с собственными рощами и собственным заводом. Все оливки в наших бутылках — из рощ, принадлежащих заводу; уход, обрезку и сбор урожая ведёт наша команда.',z2:'Дерево и женщина на нашей этикетке — символ этой связи: оливковое дерево, укоренённое в своей земле, и люди Эгейского побережья, которые его растят.',vm:'Мемеджик',vmd:'Местный эгейский сорт',va:'Айвалык',vad:'Олива залива Эдремит',vg:'Гемлик',vgd:'Крупная и маслянистая',fe:'Наш завод',fh:'С ветки в бутылку',fp:'Каждый этап — под одной крышей, на нашем заводе рядом с рощами.',st:[['Сбор','Оливки собирают с веток в наших собственных рощах.'],['Сортировка','Листья и веточки отсеиваются.'],['Мойка','Оливки моют на конвейере и готовят к отжиму.'],['Отжим','Современное оборудование рядом с наследием старых прессов.'],['Сепарация','Сепаратор отделяет масло от воды и мезги.'],['Розлив','Каждую бутылку бережно укупоривают под этикеткой Nilea.']],we:'Оптовые продажи',wh:'Для вашего ресторана, отеля или магазина.',wp:'Для оптовых заказов — цены напрямую от производителя. Заполните форму, и мы пришлём предложение под ваши задачи.',w1:'Рестораны и отели',w2:'Гастрономы и магазины',w3:'Корпоративные подарки',f1:'Компания',f2:'Имя',f3:'Город / страна',f4:'Продукт',f5:'Количество',f5p:'напр. 50 × 1 л',f6:'Комментарий',fb:'Запросить предложение',fall:'Вся продукция',wq:'Здравствуйте, Nilea! Хочу получить оптовое предложение.',wcopy:'Запрос скопирован — отправьте его нам в Instagram.',wneed:'Укажите компанию или имя и количество.',ge:'Галерея',gh:'От берега до рощи',gi:'Мы в Instagram',ch:'Бутылка Эгейского моря для вашего стола.',cp:'Пишите нам по заказам и вопросам.',x1:'Разделы',x2:'Контакты',x3:'Заказ',x4:'Корзина',x5:'Заказ через WhatsApp',k1:'Ваша корзина',kE:'Корзина пуста.',kB:'К продукции',kT:'Итого',kN:'Имя (необязательно)',kA:'Адрес доставки (необязательно)',kW:'Заказать в WhatsApp',kC:'Скопировать заказ',kI:'Написать в Instagram',kOk:'Заказ скопирован.',kR:'Удалить',pcs:'шт.',pa:'Цена по запросу',oi:'Здравствуйте, Nilea! Хочу заказать:',ship:'Доставка бесплатна для всех заказов, бережная упаковка.',tel:'Тел.',loc:'ru-RU'},
-ar:{bk:'← الرئيسية',sh:['شحن مجاني لجميع الطلبات','إصدار خاص من الحصاد الأول 2026','من بساتيننا'],card:'اشترِ بالبطاقة',n1:'المنتجات',n2:'بساتيننا',n3:'البيع بالجملة',n4:'المعرض',n5:'تواصل معنا',h1:'أول حصاد من بحر إيجه، <em>في زجاجة.</em>',hp:'زيت زيتون بكر ممتاز من زيتون ميميجيك وأيفاليك وجملك، يُقطف من بساتيننا ويُعصر في معصرتنا الخاصة.',hc:'تسوّق الآن',s1:'الحصاد الأول',s2:'إصدار خاص',pe:'المنتجات',ph:'زيت هذا الموسم',pp:'الأسعار والمخزون محدّثة دائمًا. املأ سلتك وأرسل طلبك عبر واتساب بلمسة واحدة.',in:'متوفر',low:'كمية محدودة',out:'نفدت الكمية',ask:'اسأل عن السعر',add:'أضف إلى السلة',ze:'بساتيننا',zh:'أشجارنا تنمو بجوار معصرتنا.',z1:'نيليا علامة بيت زيت زيتون في إيجه يملك بساتينه ومعصرته الخاصة. كل زيتونة في زجاجاتنا تأتي من بساتين تملكها معصرتنا، ويعتني بها فريقنا ويقلّمها ويحصدها.',z2:'الشجرة والمرأة على ملصقنا رمز لهذه الصلة: شجرة زيتون متجذرة في أرضها، وأهل إيجه الذين يرعونها.',vm:'ميميجيك',vmd:'صنف إيجي أصيل',va:'أيفاليك',vad:'زيتون خليج إدرميت',vg:'جملك',vgd:'ممتلئ وغني بالزيت',fe:'معصرتنا',fh:'من الغصن إلى الزجاجة',fp:'كل مرحلة تحت سقف واحد، في معصرتنا بجوار البساتين.',st:[['الحصاد','يُقطف الزيتون من الأغصان في بساتيننا.'],['الفرز','تُفصل الأوراق والأغصان بالغربال.'],['الغسل','يُغسل الزيتون على السير ويُجهَّز للعصر.'],['العصر','آلات اليوم إلى جانب إرث المعاصر القديمة.'],['الفصل','يفصل الفاصل الزيت عن الماء والتفل.'],['التعبئة','تُغلق كل زجاجة بعناية تحت ملصق نيليا.']],we:'البيع بالجملة',wh:'لمطعمك أو فندقك أو متجرك.',wp:'نقدّم أسعارًا مباشرة من المنتج للطلبات الكبيرة. املأ النموذج وسنرسل لك عرضًا يناسب احتياجك.',w1:'المطاعم والفنادق',w2:'محلات الأطعمة والمتاجر',w3:'هدايا الشركات',f1:'الشركة',f2:'الاسم',f3:'المدينة / الدولة',f4:'المنتج',f5:'الكمية',f5p:'مثال: 50 × 1 لتر',f6:'ملاحظة',fb:'اطلب عرض سعر',fall:'كل المنتجات',wq:'مرحبًا نيليا، أود الحصول على عرض سعر للجملة.',wcopy:'تم نسخ الطلب — أرسله إلينا عبر إنستغرام.',wneed:'يرجى كتابة اسم الشركة أو الاسم والكمية.',ge:'المعرض',gh:'من الساحل إلى البستان',gi:'تابعنا على إنستغرام',ch:'زجاجة من إيجه لمائدتك.',cp:'راسلنا للطلبات والاستفسارات.',x1:'استكشف',x2:'تواصل',x3:'الطلب',x4:'سلتي',x5:'اطلب عبر واتساب',k1:'سلتك',kE:'سلتك فارغة.',kB:'العودة إلى المنتجات',kT:'المجموع',kN:'الاسم (اختياري)',kA:'عنوان التوصيل (اختياري)',kW:'اطلب عبر واتساب',kC:'انسخ الطلب',kI:'راسلنا على إنستغرام',kOk:'تم نسخ الطلب.',kR:'إزالة',pcs:'قطعة',pa:'السعر عند الطلب',oi:'مرحبًا نيليا، أود أن أطلب:',ship:'الشحن مجاني لجميع الطلبات مع تغليف بعناية.',tel:'هاتف',loc:'ar'}};
+tr:{n1:'Koleksiyon',n2:'Hikâye',n3:'Sofrada',n4:'Toptan',n5:'İletişim',eb:'2026 İlk Hasat · Özel Seri',h1:'Ege’den sofraya,<br><i>damla damla.</i>',hp:'Memecik, Ayvalık ve Gemlik zeytinlerinden natürel sızma zeytinyağı.',hc:'Koleksiyonu keşfet',hint:'KAYDIRIN',se:'Şişeyi tanıyın',sh:'Etiketteki her satır bir hikâye.',c1:'Etiketin üzerindeki ibare: sezonun ilk hasadından ayrılmış özel bir seri.',c2h:'Memecik · Ayvalık · Gemlik',c2:'Üç Ege zeytin çeşidi, tek şişede.',c3h:'Ağaç ve kadın',c3:'Nilea amblemi: köklerinden dallarına bir zeytin ağacı.',c4h:'Natürel sızma zeytinyağı',c4:'Koyu cam şişede, sofraya hazır.',oh:'Her şişe, bir bahçeden başlar.',o1:'Nilea’nın hikâyesi Ege’de, denize bakan zeytinliklerde başlar ve sofrada tamamlanır.',o2:'Zeytinlerimiz fabrikamıza ait bu bahçelerden gelir; bakımını ve hasadını kendi ekibimiz yapar.',ocap:'Zeytinliğimiz, Ege kıyısı',kh:'Nilea ailesi',kp:'Aynı zeytinyağı, sofraya ve kullanıma göre farklı ambalajlar.',fe:'Ürün ailesi',fh:'Bir zeytin ağacı,<br>beş farklı sofra.',fp:'Cam şişeden tenekeye, aynı Ege bahçesinin ürünü.',th:'Birkaç damla,<br>gündelik bir ritüel.',r1b:'Kahvaltı',r1:'Bir dilim ekmek, bir tutam tuz, birkaç damla Nilea.',r2b:'Salata',r2:'Son dokunuş olarak, çiğ ve sade.',r3b:'Akşam',r3:'Fırından çıkan sebzelerin üzerine.',ge:'Galeri',gh:'Bahçeden kareler',g1:'Özel Seri, bahçede',g2:'Zeytinlik',g3:'Teneke ailesi',g4:'Zeytinyağlı sabun',g5:'Ege kıyısı',ch:'Sipariş ve iş birlikleri',cp:'Sipariş, toptan alım ve sorularınız için bize yazın.',top:'Başa dön',x2:'Marka',x3:'Sosyal',in:'Stokta var',low:'Son ürünler',out:'Tükendi',ask:'Fiyat için yazın',add:'Sepete ekle',bk:'← Ana sayfa',we:'Toptan satış',wh:'Restoranınız, oteliniz ya da mağazanız için.',wp:'Toplu alımlarda doğrudan üreticiden fiyat veriyoruz. Formu doldurun, ihtiyacınıza göre teklifimizi iletelim.',w1:'Restoran ve oteller',w2:'Şarküteri ve mağazalar',w3:'Kurumsal hediye',f1:'Firma',f2:'Ad soyad',f3:'Şehir / ülke',f4:'Ürün',f5:'Miktar',f5p:'örn. 50 adet 500 ml',f6:'Not',fb:'Teklif iste',fall:'Tüm ürünler',wq:'Merhaba Nilea, toptan alım için teklif almak istiyorum.',wcopy:"Talep metni kopyalandı. Instagram'dan bize gönderebilirsiniz.",wneed:'Lütfen firma ya da ad ve miktar yazın.',k1:'Sepetiniz',kE:'Sepetiniz boş.',kB:'Koleksiyona dön',kT:'Toplam',kN:'Ad soyad (isteğe bağlı)',kA:'Teslimat adresi (isteğe bağlı)',kW:'WhatsApp ile sipariş ver',kC:'Siparişi kopyala',kI:"Instagram'dan mesaj gönder",kOk:'Sipariş metni kopyalandı.',kR:'Kaldır',pcs:'adet',pa:'Fiyat sorulacak',oi:'Merhaba Nilea, sipariş vermek istiyorum:',tel:'Tel',loc:'tr-TR'},
+en:{n1:'Collection',n2:'Story',n3:'At the table',n4:'Wholesale',n5:'Contact',eb:'2026 First Harvest · Special Edition',h1:'From the Aegean to your table,<br><i>drop by drop.</i>',hp:'Extra virgin olive oil from Memecik, Ayvalık and Gemlik olives.',hc:'Explore the collection',hint:'SCROLL',se:'Meet the bottle',sh:'Every line on the label tells a story.',c1:"As the label says: a special edition set aside from the season's first harvest.",c2h:'Memecik · Ayvalık · Gemlik',c2:'Three Aegean olive varieties in one bottle.',c3h:'The tree and the woman',c3:'The Nilea emblem: an olive tree from its roots to its branches.',c4h:'Extra virgin olive oil',c4:'In dark glass, ready for the table.',oh:'Every bottle begins in a grove.',o1:"Nilea's story begins in Aegean groves overlooking the sea and ends at your table.",o2:'Our olives come from these groves, owned by our mill and tended and harvested by our own team.',ocap:'Our grove on the Aegean coast',kh:'The Nilea family',kp:'The same olive oil, packed for every table and use.',fe:'Product family',fh:'One olive tree,<br>five different tables.',fp:'From glass bottle to tin, all from the same Aegean grove.',th:'A few drops,<br>an everyday ritual.',r1b:'Breakfast',r1:'A slice of bread, a pinch of salt, a few drops of Nilea.',r2b:'Salad',r2:'As the finishing touch, raw and simple.',r3b:'Dinner',r3:'Over vegetables fresh from the oven.',ge:'Gallery',gh:'Scenes from the grove',g1:'Special Edition in the grove',g2:'Olive grove',g3:'The tin family',g4:'Olive oil soap',g5:'Aegean coast',ch:'Orders & partnerships',cp:'Write to us for orders, wholesale and questions.',top:'Back to top',x2:'Brand',x3:'Social',in:'In stock',low:'Few left',out:'Sold out',ask:'Ask for price',add:'Add to basket',bk:'← Home',we:'Wholesale',wh:'For your restaurant, hotel or shop.',wp:"We quote directly from the producer for bulk orders. Fill in the form and we'll send an offer for your needs.",w1:'Restaurants & hotels',w2:'Delis & shops',w3:'Corporate gifts',f1:'Company',f2:'Name',f3:'City / country',f4:'Product',f5:'Quantity',f5p:'e.g. 50 × 500 ml',f6:'Note',fb:'Request a quote',fall:'All products',wq:"Hello Nilea, I'd like a wholesale quote.",wcopy:'Request copied — send it to us on Instagram.',wneed:'Please enter a company or name and a quantity.',k1:'Your basket',kE:'Your basket is empty.',kB:'Back to the collection',kT:'Total',kN:'Name (optional)',kA:'Delivery address (optional)',kW:'Order via WhatsApp',kC:'Copy order',kI:'Message us on Instagram',kOk:'Order copied.',kR:'Remove',pcs:'pcs',pa:'Price on request',oi:"Hello Nilea, I'd like to order:",tel:'Tel',loc:'en-GB'},
+de:{n1:'Kollektion',n2:'Geschichte',n3:'Bei Tisch',n4:'Großhandel',n5:'Kontakt',eb:'Erste Ernte 2026 · Sonderedition',h1:'Von der Ägäis auf den Tisch,<br><i>Tropfen für Tropfen.</i>',hp:'Natives Olivenöl extra aus Memecik-, Ayvalık- und Gemlik-Oliven.',hc:'Kollektion entdecken',hint:'SCROLLEN',se:'Die Flasche',sh:'Jede Zeile des Etiketts erzählt eine Geschichte.',c1:'Wie das Etikett sagt: eine Sonderedition aus der ersten Ernte der Saison.',c2h:'Memecik · Ayvalık · Gemlik',c2:'Drei ägäische Olivensorten in einer Flasche.',c3h:'Baum und Frau',c3:'Das Nilea-Emblem: ein Olivenbaum von den Wurzeln bis zu den Zweigen.',c4h:'Natives Olivenöl extra',c4:'In dunklem Glas, bereit für den Tisch.',oh:'Jede Flasche beginnt in einem Hain.',o1:'Nileas Geschichte beginnt in Hainen mit Blick auf die Ägäis und endet an Ihrem Tisch.',o2:'Unsere Oliven stammen aus diesen Hainen, die unserer Mühle gehören und von unserem eigenen Team gepflegt und geerntet werden.',ocap:'Unser Hain an der Ägäisküste',kh:'Die Nilea-Familie',kp:'Dasselbe Olivenöl, verpackt für jeden Tisch und Zweck.',fe:'Produktfamilie',fh:'Ein Olivenbaum,<br>fünf verschiedene Tische.',fp:'Von der Glasflasche bis zur Dose – alles aus demselben ägäischen Hain.',th:'Ein paar Tropfen,<br>ein tägliches Ritual.',r1b:'Frühstück',r1:'Eine Scheibe Brot, eine Prise Salz, ein paar Tropfen Nilea.',r2b:'Salat',r2:'Als letzter Schliff, roh und pur.',r3b:'Abendessen',r3:'Über Gemüse frisch aus dem Ofen.',ge:'Galerie',gh:'Bilder aus dem Hain',g1:'Sonderedition im Hain',g2:'Olivenhain',g3:'Die Dosen',g4:'Olivenölseife',g5:'Ägäisküste',ch:'Bestellungen & Partnerschaften',cp:'Schreiben Sie uns für Bestellungen, Großhandel und Fragen.',top:'Nach oben',x2:'Marke',x3:'Social',in:'Auf Lager',low:'Nur noch wenige',out:'Ausverkauft',ask:'Preis auf Anfrage',add:'In den Warenkorb',bk:'← Startseite',we:'Großhandel',wh:'Für Ihr Restaurant, Hotel oder Geschäft.',wp:'Für Großmengen erhalten Sie Preise direkt vom Erzeuger. Füllen Sie das Formular aus, und wir senden Ihnen ein passendes Angebot.',w1:'Restaurants & Hotels',w2:'Feinkost & Läden',w3:'Firmengeschenke',f1:'Firma',f2:'Name',f3:'Stadt / Land',f4:'Produkt',f5:'Menge',f5p:'z. B. 50 × 500 ml',f6:'Nachricht',fb:'Angebot anfordern',fall:'Alle Produkte',wq:'Hallo Nilea, ich hätte gern ein Großhandelsangebot.',wcopy:'Anfrage kopiert – senden Sie sie uns über Instagram.',wneed:'Bitte Firma oder Name und Menge angeben.',k1:'Ihr Warenkorb',kE:'Ihr Warenkorb ist leer.',kB:'Zur Kollektion',kT:'Summe',kN:'Name (optional)',kA:'Lieferadresse (optional)',kW:'Per WhatsApp bestellen',kC:'Bestellung kopieren',kI:'Nachricht auf Instagram',kOk:'Bestellung kopiert.',kR:'Entfernen',pcs:'Stk.',pa:'Preis auf Anfrage',oi:'Hallo Nilea, ich möchte bestellen:',tel:'Tel.',loc:'de-DE'},
+ru:{n1:'Коллекция',n2:'История',n3:'За столом',n4:'Опт',n5:'Контакты',eb:'Первый урожай 2026 · Особая серия',h1:'С Эгейского берега к столу —<br><i>капля за каплей.</i>',hp:'Оливковое масло extra virgin из оливок Мемеджик, Айвалык и Гемлик.',hc:'Смотреть коллекцию',hint:'ЛИСТАЙТЕ',se:'Знакомьтесь: бутылка',sh:'Каждая строка этикетки — история.',c1:'Как сказано на этикетке: особая серия из первого урожая сезона.',c2h:'Мемеджик · Айвалык · Гемлик',c2:'Три эгейских сорта оливок в одной бутылке.',c3h:'Дерево и женщина',c3:'Эмблема Nilea: оливковое дерево от корней до ветвей.',c4h:'Оливковое масло extra virgin',c4:'В тёмном стекле, готово к столу.',oh:'Каждая бутылка начинается в роще.',o1:'История Nilea начинается в рощах с видом на Эгейское море и завершается за вашим столом.',o2:'Наши оливки — из этих рощ, принадлежащих нашему заводу; уход и сбор урожая ведёт наша команда.',ocap:'Наша роща на эгейском побережье',kh:'Семейство Nilea',kp:'Одно и то же масло в разной упаковке — для любого стола.',fe:'Линейка',fh:'Одно оливковое дерево —<br>пять разных столов.',fp:'От стеклянной бутылки до жестяной банки — всё из одной эгейской рощи.',th:'Несколько капель —<br>ежедневный ритуал.',r1b:'Завтрак',r1:'Ломтик хлеба, щепотка соли, несколько капель Nilea.',r2b:'Салат',r2:'Последний штрих — в чистом виде.',r3b:'Ужин',r3:'Поверх овощей прямо из духовки.',ge:'Галерея',gh:'Кадры из рощи',g1:'Особая серия в роще',g2:'Оливковая роща',g3:'Жестяные банки',g4:'Мыло на оливковом масле',g5:'Эгейское побережье',ch:'Заказы и сотрудничество',cp:'Пишите нам по заказам, опту и вопросам.',top:'Наверх',x2:'Бренд',x3:'Соцсети',in:'В наличии',low:'Осталось мало',out:'Нет в наличии',ask:'Цена по запросу',add:'В корзину',bk:'← Главная',we:'Оптовые продажи',wh:'Для вашего ресторана, отеля или магазина.',wp:'Для оптовых заказов — цены напрямую от производителя. Заполните форму, и мы пришлём предложение под ваши задачи.',w1:'Рестораны и отели',w2:'Гастрономы и магазины',w3:'Корпоративные подарки',f1:'Компания',f2:'Имя',f3:'Город / страна',f4:'Продукт',f5:'Количество',f5p:'напр. 50 × 500 мл',f6:'Комментарий',fb:'Запросить предложение',fall:'Вся продукция',wq:'Здравствуйте, Nilea! Хочу получить оптовое предложение.',wcopy:'Запрос скопирован — отправьте его нам в Instagram.',wneed:'Укажите компанию или имя и количество.',k1:'Ваша корзина',kE:'Корзина пуста.',kB:'К коллекции',kT:'Итого',kN:'Имя (необязательно)',kA:'Адрес доставки (необязательно)',kW:'Заказать в WhatsApp',kC:'Скопировать заказ',kI:'Написать в Instagram',kOk:'Заказ скопирован.',kR:'Удалить',pcs:'шт.',pa:'Цена по запросу',oi:'Здравствуйте, Nilea! Хочу заказать:',tel:'Тел.',loc:'ru-RU'},
+ar:{n1:'المجموعة',n2:'القصة',n3:'على المائدة',n4:'الجملة',n5:'تواصل معنا',eb:'الحصاد الأول 2026 · إصدار خاص',h1:'من إيجه إلى مائدتك،<br><i>قطرة قطرة.</i>',hp:'زيت زيتون بكر ممتاز من زيتون ميميجيك وأيفاليك وجملك.',hc:'اكتشف المجموعة',hint:'مرّر',se:'تعرّف على الزجاجة',sh:'كل سطر على الملصق يحكي قصة.',c1:'كما يقول الملصق: إصدار خاص من أول حصاد في الموسم.',c2h:'ميميجيك · أيفاليك · جملك',c2:'ثلاثة أصناف زيتون إيجية في زجاجة واحدة.',c3h:'الشجرة والمرأة',c3:'شعار نيليا: شجرة زيتون من جذورها إلى أغصانها.',c4h:'زيت زيتون بكر ممتاز',c4:'في زجاج داكن، جاهز للمائدة.',oh:'كل زجاجة تبدأ من بستان.',o1:'تبدأ قصة نيليا في بساتين تطل على بحر إيجه وتكتمل على مائدتك.',o2:'يأتي زيتوننا من هذه البساتين التي تملكها معصرتنا، ويعتني بها فريقنا ويحصدها.',ocap:'بستاننا على ساحل إيجه',kh:'عائلة نيليا',kp:'زيت الزيتون نفسه بعبوات تناسب كل مائدة واستخدام.',fe:'عائلة المنتجات',fh:'شجرة زيتون واحدة،<br>خمس موائد مختلفة.',fp:'من الزجاجة إلى العلبة، كلها من البستان الإيجي نفسه.',th:'بضع قطرات،<br>طقس يومي.',r1b:'الإفطار',r1:'شريحة خبز، رشة ملح، وبضع قطرات من نيليا.',r2b:'السلطة',r2:'لمسة أخيرة، نيئًا وببساطة.',r3b:'العشاء',r3:'فوق الخضار الخارجة من الفرن.',ge:'المعرض',gh:'لقطات من البستان',g1:'الإصدار الخاص في البستان',g2:'بستان الزيتون',g3:'عائلة العلب',g4:'صابون زيت الزيتون',g5:'ساحل إيجه',ch:'الطلبات والشراكات',cp:'راسلنا للطلبات والجملة والاستفسارات.',top:'العودة للأعلى',x2:'العلامة',x3:'التواصل الاجتماعي',in:'متوفر',low:'كمية محدودة',out:'نفدت الكمية',ask:'اسأل عن السعر',add:'أضف إلى السلة',bk:'← الرئيسية',we:'البيع بالجملة',wh:'لمطعمك أو فندقك أو متجرك.',wp:'نقدّم أسعارًا مباشرة من المنتج للطلبات الكبيرة. املأ النموذج وسنرسل لك عرضًا يناسب احتياجك.',w1:'المطاعم والفنادق',w2:'محلات الأطعمة والمتاجر',w3:'هدايا الشركات',f1:'الشركة',f2:'الاسم',f3:'المدينة / الدولة',f4:'المنتج',f5:'الكمية',f5p:'مثال: 50 × 500 مل',f6:'ملاحظة',fb:'اطلب عرض سعر',fall:'كل المنتجات',wq:'مرحبًا نيليا، أود الحصول على عرض سعر للجملة.',wcopy:'تم نسخ الطلب — أرسله إلينا عبر إنستغرام.',wneed:'يرجى كتابة اسم الشركة أو الاسم والكمية.',k1:'سلتك',kE:'سلتك فارغة.',kB:'العودة إلى المجموعة',kT:'المجموع',kN:'الاسم (اختياري)',kA:'عنوان التوصيل (اختياري)',kW:'اطلب عبر واتساب',kC:'انسخ الطلب',kI:'راسلنا على إنستغرام',kOk:'تم نسخ الطلب.',kR:'إزالة',pcs:'قطعة',pa:'السعر عند الطلب',oi:'مرحبًا نيليا، أود أن أطلب:',tel:'هاتف',loc:'ar'}};
 let L='tr';try{const s=localStorage.getItem('nilea-lang');if(T[s])L=s;else{const n=(navigator.language||'tr').slice(0,2);if(T[n])L=n}}catch(e){}
 const t=k=>T[L][k]??T.tr[k];
 const tl=n=>new Intl.NumberFormat(t('loc'),{style:'currency',currency:'TRY',maximumFractionDigits:0}).format(n);
-
-let MEDIA={},PRODUCTS=[],FILEP={},SET={},DB=null,ASSETS=null,CAN=false;
+let P=[],SET={};
+const pf=(p,f)=>(L!=='tr'&&p.i18n&&p.i18n[L]&&p.i18n[L][f])||p[f];
+const wa=()=>{const d=(SET.whatsapp||'').replace(/\D/g,'');return d.startsWith('0')?'90'+d.slice(1):d};
 let cart=[];try{cart=JSON.parse(localStorage.getItem('nilea-cart')||'[]')}catch(e){}
 const saveCart=()=>{try{localStorage.setItem('nilea-cart',JSON.stringify(cart))}catch(e){}};
-const pf=(p,f)=>{if(L==='tr')return p[f];const a=(p.i18n&&p.i18n[L])||(FILEP[p.id]&&FILEP[p.id].i18n&&FILEP[p.id].i18n[L]);return (a&&a[f])||p[f]};
-const wa=()=>{const d=(SET.whatsapp||'').replace(/\D/g,'');return d.startsWith('0')?'90'+d.slice(1):d};
-
-/* ---------- static parts ---------- */
-const STEPK=['harvest2','sieve','belt','mill','sep','bottle'];
-const GAL=[['coast','4/5'],['grove2','3/4'],['table','4/5'],['people','4/5'],['wheel','5/4'],['shop','4/5'],['olivehand','3/4'],['sieve2','5/4'],['field','4/5'],['stone','4/5']];
-$('#strip').innerHTML=GAL.map((g,i)=>`<button style="--r:${g[1]}" data-i="${i}" aria-label="${i+1}"><img class="m" data-m="${g[0]}" alt="" loading="lazy"></button>`).join('');
 
 function applyLang(){
  document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';$('#lang').value=L;
- document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=t(el.dataset.t)});
- document.querySelectorAll('[data-th]').forEach(el=>{el.innerHTML=t(el.dataset.th)});
- document.querySelectorAll('[data-tp]').forEach(el=>{el.placeholder=t(el.dataset.tp)});
- $('#steps').innerHTML=t('st').map((s,i)=>`<article class="step"><div class="ph"><img class="m" data-m="${STEPK[i]}" alt="${esc(s[0])}"></div><h3><small>0${i+1}</small>${esc(s[0])}</h3><p>${esc(s[1])}</p></article>`).join('');
- $('#sh1').innerHTML=$('#sh2').innerHTML=[...t('sh'),...t('sh')].map(x=>`<span>${esc(x)}</span><i>◆</i>`).join('');
- applyMedia();renderProducts();renderCart();renderContact();fillWsProducts();
+ document.querySelectorAll('[data-t]').forEach(el=>el.textContent=t(el.dataset.t));
+ document.querySelectorAll('[data-th]').forEach(el=>el.innerHTML=t(el.dataset.th));
+ document.querySelectorAll('[data-tp]').forEach(el=>el.placeholder=t(el.dataset.tp));
+ renderRows();renderShelf();renderCart();renderContact();fillWs();
 }
 $('#lang').onchange=e=>{L=e.target.value;try{localStorage.setItem('nilea-lang',L)}catch(x){}applyLang()};
-const sc=d=>{const el=$('#steps');const w=el.querySelector('.step').offsetWidth+14;el.scrollBy({left:(L==='ar'?-d:d)*w,behavior:'smooth'})};
-$('#sp').onclick=()=>sc(-1);$('#sn').onclick=()=>sc(1);
 
-function applyMedia(){document.querySelectorAll('[data-m]').forEach(el=>{const u=MEDIA[el.dataset.m];if(u&&okUrl(u)&&el.getAttribute('src')!==u)el.src=u})}
-
-/* ---------- products ---------- */
-const imgOf=p=>okUrl(p.img)?p.img:(MEDIA[p.img]||'');
-const sorted=()=>[...PRODUCTS].sort((a,b)=>(a.sira||0)-(b.sira||0));
-function renderProducts(){
- const list=sorted();
- $('#plist').innerHTML=list.map(p=>{
-  const sold=p.stok==='yok',hasP=typeof p.fiyat==='number'&&p.fiyat>0,im=imgOf(p);
+/* ---------------- koleksiyon satırları ---------------- */
+const hi=$('#hoverImg'),hiImg=hi.querySelector('img');let hov=-1,rows=[];
+function renderRows(){
+ $('#rows').innerHTML=P.map((p,i)=>{const sold=p.stok==='yok',has=typeof p.fiyat==='number'&&p.fiyat>0;
   const chip=sold?`<span class="chip yok">${t('out')}</span>`:p.stok==='az'?`<span class="chip az">${t('low')}</span>`:`<span class="chip">${t('in')}</span>`;
-  const price=hasP?`<span class="price">${typeof p.eskiFiyat==='number'&&p.eskiFiyat>p.fiyat?`<s>${esc(tl(p.eskiFiyat))}</s>`:''}${esc(tl(p.fiyat))}</span>`:`<span class="price na">${t('ask')}</span>`;
-  return `<article class="pc rv in ${sold?'sold':''}" data-id="${esc(p.id)}">
-   <div class="pimg">${im?`<img class="m" src="${esc(im)}" alt="${esc(pf(p,'ad'))}">`:'<div class="m" style="height:100%"></div>'}${p.hacim?`<span class="vol">${esc(p.hacim)}</span>`:''}${sold?`<span class="soldtag">${t('out')}</span>`:''}</div>
-   <h3>${esc(pf(p,'ad'))}</h3><div class="sub">${esc(pf(p,'alt'))}</div><p>${esc(pf(p,'aciklama'))}</p>
-   <div class="prow">${price}${chip}</div>
-   <div class="buy"><div class="qty"><button data-q="-1" aria-label="-" ${sold?'disabled':''}>−</button><input type="number" min="1" max="99" value="1" aria-label="${t('pcs')}" ${sold?'disabled':''}><button data-q="1" aria-label="+" ${sold?'disabled':''}>+</button></div><button class="btn dark" data-add ${sold?'disabled':''}>${sold?t('out'):t('add')}</button></div>${!sold&&typeof p.odemeLinki==='string'&&p.odemeLinki.startsWith('https://')?`<a class="btn solid" style="margin-top:8px" href="${esc(p.odemeLinki)}" target="_blank" rel="noopener">${t('card')}</a>`:''}
-  </article>`}).join('');
- const sn=L==='tr'?(SET.kargoNotu||''):t('ship');$('#shipnote').textContent=sn;$('#fship').textContent=sn;
+  const price=has?`<span class="price">${typeof p.eskiFiyat==='number'&&p.eskiFiyat>p.fiyat?`<s>${esc(tl(p.eskiFiyat))}</s>`:''}${esc(tl(p.fiyat))}</span>`:`<span class="price na">${t('ask')}</span>`;
+  return `<div class="row ${sold?'sold':''}" data-i="${i}"><div class="rthumb"><img src="${esc(p.img)}" alt=""></div>
+   <div><h3>${esc(pf(p,'ad'))}</h3></div>
+   <div><span class="f">${esc(pf(p,'tur'))}${p.hacim&&p.hacim!==p.ad?' · '+esc(p.hacim):''}</span><span class="d">${esc(pf(p,'aciklama'))}</span></div>
+   <div class="pr">${price}${chip}</div>
+   <div class="buy"><div class="qty"><button data-q="-1" aria-label="-" ${sold?'disabled':''}>−</button><input type="number" min="1" max="99" value="1" aria-label="${t('pcs')}" ${sold?'disabled':''}><button data-q="1" aria-label="+" ${sold?'disabled':''}>+</button></div><button class="btn dark" data-add ${sold?'disabled':''}>${sold?t('out'):t('add')}</button></div></div>`}).join('');
+ rows=[...document.querySelectorAll('.row')];hov=-1;
+ rows.forEach((r,i)=>{r.addEventListener('mouseenter',()=>setHover(i));r.addEventListener('mouseleave',()=>setHover(-1))});
+ $('#fcol1').innerHTML=`<b>${t('n1')}</b>`+P.map(p=>`<a href="#collection">${esc(pf(p,'ad'))}</a>`).join('');
 }
-$('#plist').addEventListener('click',e=>{
- const c=e.target.closest('.pc');if(!c)return;const inp=c.querySelector('input');
- const q=e.target.closest('[data-q]');if(q){inp.value=Math.max(1,Math.min(99,(+inp.value||1)+(+q.dataset.q)));return}
- if(e.target.closest('[data-add]')){const p=PRODUCTS.find(x=>x.id===c.dataset.id);if(!p||p.stok==='yok')return;
-  const it=cart.find(x=>x.id===p.id),n=Math.max(1,+inp.value||1);if(it)it.n+=n;else cart.push({id:p.id,n});saveCart();renderCart();openD('#cart')}
-});
+function setHover(i){if(i===hov)return;hov=i;rows.forEach((r,k)=>r.classList.toggle('on',k===i));if(i>=0){hiImg.src=P[i].img;hi.style.opacity=1}else hi.style.opacity=0}
+$('#rows').addEventListener('click',e=>{const r=e.target.closest('.row');if(!r)return;const inp=r.querySelector('input'),q=e.target.closest('[data-q]');
+ if(q){inp.value=clamp((+inp.value||1)+(+q.dataset.q),1,99);return}
+ if(e.target.closest('[data-add]')){const p=P[+r.dataset.i];if(!p||p.stok==='yok')return;const it=cart.find(c=>c.id===p.id),n=Math.max(1,+inp.value||1);if(it)it.n+=n;else cart.push({id:p.id,n});saveCart();renderCart();openCart()}});
 
-/* ---------- cart ---------- */
-const lines=()=>cart.map(c=>({c,p:PRODUCTS.find(x=>x.id===c.id)})).filter(x=>x.p);
-function orderText(){
- let s=t('oi')+'\n',sum=0;lines().forEach(({c,p})=>{const has=typeof p.fiyat==='number'&&p.fiyat>0;if(has)sum+=p.fiyat*c.n;s+=`• ${c.n} ${t('pcs')} ${pf(p,'ad')} ${p.hacim||''}${has?' — '+tl(p.fiyat*c.n):''}\n`});
- if(sum)s+=`\n${t('kT')}: ${tl(sum)}`;const nm=$('#oname')?.value.trim(),ad=$('#oaddr')?.value.trim();if(nm)s+=`\n\n${nm}`;if(ad)s+=`\n${ad}`;return s}
-function renderCart(){
- const Ls=lines();$('#cnt').textContent=Ls.reduce((a,x)=>a+x.c.n,0)||'';
- if(!Ls.length){$('#cartBody').innerHTML=`<div class="empty">${t('kE')}</div>`;$('#cartFoot').innerHTML=`<a class="btn" href="#urunler" data-close>${t('kB')}</a>`;return}
- let sum=0;$('#cartBody').innerHTML=Ls.map(({c,p})=>{const has=typeof p.fiyat==='number'&&p.fiyat>0;if(has)sum+=p.fiyat*c.n;const im=imgOf(p);
-  return `<div class="ci"><div class="t">${im?`<img class="m" src="${esc(im)}" alt="">`:''}</div><div><b>${esc(pf(p,'ad'))}</b><small>${esc(p.hacim)} · ${c.n} ${t('pcs')}${p.stok==='yok'?' · '+t('out'):''}</small><br><button class="rm" data-rm="${esc(p.id)}">${t('kR')}</button></div><div class="pr">${has?esc(tl(p.fiyat*c.n)):`<small>${t('pa')}</small>`}</div></div>`}).join('')+
-  `<div style="display:grid;gap:12px;padding:18px 0"><label class="fld">${t('kN')}<input id="oname" autocomplete="name"></label><label class="fld">${t('kA')}<textarea id="oaddr" rows="2" autocomplete="street-address"></textarea></label></div>`;
- $('#cartFoot').innerHTML=`<div class="tot"><span>${t('kT')}</span><span style="direction:ltr">${sum?esc(tl(sum)):'—'}</span></div>`+
-  (wa()?`<button class="btn solid" id="sendWa">${t('kW')}</button>`:`<button class="btn solid" id="copyOrder">${t('kC')}</button><a class="btn" href="https://www.instagram.com/nilea.ege/" target="_blank" rel="noopener">${t('kI')}</a>`)+'<span class="msg ok" id="cok" aria-live="polite"></span>';
+/* ---------------- raf ---------------- */
+const shelf=$('#shelf');let pEls=[];
+function renderShelf(){pEls.forEach(d=>d.remove());pEls=P.slice(0,5).map(p=>{const d=document.createElement('div');d.className='prod';d.innerHTML=`<img src="${esc(p.img)}" alt="" style="height:${+p.shelfH||300}px"><span>${esc(pf(p,'ad'))}</span>`;shelf.appendChild(d);return d})}
+const ORDER=[3,1,0,2,4];
+function layoutShelf(){const W=shelf.clientWidth,r=shelf.getBoundingClientRect(),k=RM?1:ss(innerHeight,innerHeight*.25,r.top);const xs=[.15,.32,.5,.67,.84],z=[-120,-40,60,-40,-120],sc=innerWidth<860?W/1000:Math.min(1,W/1240);
+ pEls.forEach((d,j)=>{const i=ORDER.indexOf(j);if(i<0)return;const dx=(mx-.5)*(z[i]+140)*.18,lift=(1-ss(.15*i,.15*i+.55,k))*60;d.style.left='0';d.style.transformOrigin='bottom center';d.style.transform=`translate3d(calc(${xs[i]*W}px - 50%),${lift}px,${z[i]}px) rotateY(${(mx-.5)*-6}deg) translateX(${dx}px) scale(${sc})`;d.style.opacity=ss(.1*i,.1*i+.4,k)})}
+
+/* ---------------- dönen şişe ---------------- */
+const load=s=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src=s});
+let PLATE,INK,FULL;const R=135,CXB=143,Y0=318,Y1=726;
+function makeSpin(cv,dark){const g=cv.getContext('2d'),off=document.createElement('canvas');
+ return function(phi,zoom,lx){const w=cv.clientWidth,h=cv.clientHeight;if(!w)return;const dpr=Math.min(1.75,devicePixelRatio||1);
+  if(cv.width!==Math.round(w*dpr)){cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr);off.width=FULL.width;off.height=FULL.height}
+  g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,w,h);
+  const sc=h*.9/FULL.height*(zoom||1),bw=FULL.width*sc,bh=FULL.height*sc,bx=w/2,by=h*.5+(zoom?((zoom-1)*h*.3):0),fy=by+bh/2;
+  const gr=g.createRadialGradient(bx,fy,2,bx,fy,bw*.9);gr.addColorStop(0,dark?'rgba(0,0,0,.55)':'rgba(60,50,30,.32)');gr.addColorStop(1,'rgba(0,0,0,0)');
+  g.save();g.translate(bx,fy);g.scale(1,.12);g.translate(-bx,-fy);g.fillStyle=gr;g.fillRect(bx-bw,fy-bw,bw*2,bw*2);g.restore();
+  const o=off.getContext('2d');o.setTransform(1,0,0,1,0,0);o.globalCompositeOperation='source-over';o.globalAlpha=1;o.clearRect(0,0,off.width,off.height);o.drawImage(PLATE,0,0);
+  for(let j=-R+1;j<R;j++){const ts=Math.asin(j/R),sh=Math.cos(ts);let th=ts-phi;th=Math.atan2(Math.sin(th),Math.cos(th));
+   if(Math.abs(th)<1.28){o.globalAlpha=.3+.7*sh;o.drawImage(INK,CXB+R*Math.sin(th),Y0,1,Y1-Y0,CXB+j,Y0,1,Y1-Y0)}
+   let tb=Math.PI-ts-phi;tb=Math.atan2(Math.sin(tb),Math.cos(tb));if(Math.abs(tb)<1.28){o.globalAlpha=.08;o.drawImage(INK,CXB+R*Math.sin(tb),Y0,1,Y1-Y0,CXB+j,Y0,1,Y1-Y0)}}
+  o.globalAlpha=1;const lxp=CXB+(lx||-.55)*R,sg=o.createLinearGradient(lxp-14,0,lxp+14,0);sg.addColorStop(0,'rgba(255,248,228,0)');sg.addColorStop(.5,dark?'rgba(255,240,210,.22)':'rgba(255,248,228,.28)');sg.addColorStop(1,'rgba(255,248,228,0)');
+  o.fillStyle=sg;o.fillRect(lxp-14,150,28,620);o.globalCompositeOperation='destination-in';o.drawImage(FULL,0,0);o.globalCompositeOperation='source-over';
+  g.drawImage(off,bx-bw/2,by-bh/2,bw,bh)}}
+let heroSpin=()=>{},storySpin=()=>{};
+
+/* ---------------- kare döngüsü ---------------- */
+let mx=.5,cx=innerWidth*.5,cy=innerHeight*.5,hx=cx,hy=cy;const T0=performance.now();
+addEventListener('mousemove',e=>{cx=e.clientX;cy=e.clientY;mx=cx/innerWidth});
+const revs=[...document.querySelectorAll('[data-r]')];
+function frame(){const tm=(performance.now()-T0)/1000,sy=scrollY,vh=innerHeight,ws=document.body.classList.contains('ws');
+ $('#hd').classList.toggle('solid',ws?sy>vh*.3:sy>vh*.85);
+ if(!ws){
+ if(sy<vh*1.2){$('#heroBg').style.transform=`scale(${1.06-.05*Math.min(1,tm/30)}) translate3d(${(mx-.5)*-14}px,${sy*.25}px,0)`;
+  const cv=$('#heroSpin');cv.style.transform=(innerWidth<860?'translateX(-50%) ':'')+`translate3d(0,${sy*-.12}px,0)`;heroSpin(RM?0:tm*.45,1,-.6)}
+ const st=$('#story'),top=st.offsetTop,H=st.offsetHeight-vh,p=clamp((sy-top)/H,0,1);
+ if(sy>top-vh&&sy<top+H+vh){storySpin(p*Math.PI*2.4,1+.1*ss(.08,.2,p)*(1-ss(.86,.98,p)),-.5);
+  [[.1,.3],[.3,.5],[.5,.7],[.7,.9]].forEach(([a,b],i)=>{const k=ss(a,a+.05,p)*(1-ss(b-.04,b,p)),el=document.getElementById('c'+(i+1));el.style.opacity=k;el.style.transform=`translate3d(0,${(1-k)*24}px,0)`;el.querySelector('.ln').style.transform=`scaleX(${k})`;document.querySelectorAll('.prog b')[i].style.transform=`scaleX(${clamp((p-a)/(b-a),0,1)})`})}
+ const oi=$('#originImg'),or=oi.parentElement.getBoundingClientRect();oi.style.transform=`translate3d(0,${(or.top-vh/2)*-.12}px,0)`;
+ const ti=$('#tableImg'),tr=ti.parentElement.getBoundingClientRect();ti.style.transform=`translate3d(0,${tr.top*-.08}px,0) scale(1.04)`;
+ const gr=$('#gallery').getBoundingClientRect(),strip=$('#strip'),maxX=Math.max(0,strip.scrollWidth-innerWidth+80);strip.style.transform=`translate3d(${-clamp((vh-gr.top)/(vh+gr.height),0,1)*maxX}px,0,0)`;
+ layoutShelf();
+ hx+=(cx-hx)*.18;hy+=(cy-hy)*.18;hi.style.transform=`translate3d(${hx+40}px,${hy-160}px,0) rotate(${(cx-hx)*.02}deg)`;
+ revs.forEach(el=>{const r=el.getBoundingClientRect(),k=RM?1:ss(vh*.98,vh*.72,r.top);el.style.opacity=k;el.style.transform=`translate3d(0,${(1-k)*34}px,0)`});}
 }
+const loop=()=>{frame();requestAnimationFrame(loop)};
+
+/* ---------------- sepet ---------------- */
+const lines=()=>cart.map(c=>({c,p:P.find(x=>x.id===c.id)})).filter(x=>x.p);
+function orderText(){let s=t('oi')+'\n',sum=0;lines().forEach(({c,p})=>{const has=typeof p.fiyat==='number'&&p.fiyat>0;if(has)sum+=p.fiyat*c.n;s+=`• ${c.n} ${t('pcs')} ${pf(p,'ad')}${p.hacim&&p.hacim!==p.ad?' '+p.hacim:''}${has?' — '+tl(p.fiyat*c.n):''}\n`});
+ if(sum)s+=`\n${t('kT')}: ${tl(sum)}`;const nm=$('#oname')?.value.trim(),ad=$('#oaddr')?.value.trim();if(nm)s+=`\n\n${nm}`;if(ad)s+=`\n${ad}`;return s}
+function renderCart(){const Ls=lines();$('#cnt').textContent=Ls.reduce((a,x)=>a+x.c.n,0)||'';
+ if(!Ls.length){$('#cartBody').innerHTML=`<div class="empty">${t('kE')}</div>`;$('#cartFoot').innerHTML=`<a class="btn" href="#collection" data-close>${t('kB')}</a>`;return}
+ let sum=0;$('#cartBody').innerHTML=Ls.map(({c,p})=>{const has=typeof p.fiyat==='number'&&p.fiyat>0;if(has)sum+=p.fiyat*c.n;
+  return `<div class="ci"><div class="t"><img src="${esc(p.img)}" alt=""></div><div><b>${esc(pf(p,'ad'))}</b><small>${c.n} ${t('pcs')}${p.stok==='yok'?' · '+t('out'):''}</small><br><button class="rm" data-rm="${esc(p.id)}">${t('kR')}</button></div><div class="p">${has?esc(tl(p.fiyat*c.n)):`<small>${t('pa')}</small>`}</div></div>`}).join('')+
+  `<div style="display:grid;gap:12px;padding:18px 0"><label class="fld">${t('kN')}<input id="oname" autocomplete="name"></label><label class="fld">${t('kA')}<textarea id="oaddr" rows="2" autocomplete="street-address"></textarea></label></div>`;
+ $('#cartFoot').innerHTML=`<div class="tot"><span>${t('kT')}</span><span style="direction:ltr">${sum?esc(tl(sum)):'—'}</span></div>`+(wa()?`<button class="btn gold" id="sendWa">${t('kW')}</button>`:`<button class="btn gold" id="copyOrder">${t('kC')}</button><a class="btn" href="https://www.instagram.com/nilea.ege/" target="_blank" rel="noopener">${t('kI')}</a>`)+'<span class="msg ok" id="cok" aria-live="polite"></span>'}
 const openLink=u=>{const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';a.click()};
-$('#cart').addEventListener('click',e=>{
+function openCart(){renderCart();$('#cart').classList.add('open');document.body.style.overflow='hidden'}
+function closeCart(){$('#cart').classList.remove('open');document.body.style.overflow=''}
+$('#cartBtn').onclick=openCart;
+$('#cart').addEventListener('click',e=>{if(e.target.closest('[data-close]')){closeCart();return}
  const rm=e.target.closest('[data-rm]');if(rm){cart=cart.filter(c=>c.id!==rm.dataset.rm);saveCart();renderCart();return}
  if(e.target.id==='sendWa')openLink('https://wa.me/'+wa()+'?text='+encodeURIComponent(orderText()));
- if(e.target.id==='copyOrder')navigator.clipboard.writeText(orderText()).then(()=>$('#cok').textContent=t('kOk'),()=>{});
-});
+ if(e.target.id==='copyOrder')navigator.clipboard.writeText(orderText()).then(()=>$('#cok').textContent=t('kOk'),()=>{})});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeCart()});
 
-/* ---------- wholesale ---------- */
-function fillWsProducts(){const v=$('#w_prod').value;$('#w_prod').innerHTML=`<option value="">${t('fall')}</option>`+sorted().map(p=>`<option value="${esc(p.id)}">${esc(pf(p,'ad'))} ${esc(p.hacim)}</option>`).join('');$('#w_prod').value=v}
-$('#wf').addEventListener('submit',e=>{e.preventDefault();const g=id=>$('#'+id).value.trim();const m=$('#wmsg');
+/* ---------------- toptan ---------------- */
+function fillWs(){const v=$('#w_prod').value;$('#w_prod').innerHTML=`<option value="">${t('fall')}</option>`+P.map(p=>`<option value="${esc(p.id)}">${esc(pf(p,'ad'))}</option>`).join('');$('#w_prod').value=v}
+$('#wf').addEventListener('submit',e=>{e.preventDefault();const g=id=>$('#'+id).value.trim(),m=$('#wmsg');
  if(!(g('w_firm')||g('w_name'))||!g('w_qty')){m.className='msg err';m.textContent=t('wneed');return}
- const p=PRODUCTS.find(x=>x.id===g('w_prod'));
- const s=`${t('wq')}\n\n${t('f1')}: ${g('w_firm')}\n${t('f2')}: ${g('w_name')}\n${t('f3')}: ${g('w_city')}\n${t('f4')}: ${p?pf(p,'ad')+' '+p.hacim:t('fall')}\n${t('f5')}: ${g('w_qty')}${g('w_note')?'\n'+t('f6')+': '+g('w_note'):''}`;
- if(wa()){openLink('https://wa.me/'+wa()+'?text='+encodeURIComponent(s));m.className='msg';m.textContent=''}
- else navigator.clipboard.writeText(s).then(()=>{m.className='msg ok';m.textContent=t('wcopy');openLink('https://www.instagram.com/nilea.ege/')},()=>{m.className='msg err';m.textContent=t('wcopy')});
-});
+ const p=P.find(x=>x.id===g('w_prod'));const s=`${t('wq')}\n\n${t('f1')}: ${g('w_firm')}\n${t('f2')}: ${g('w_name')}\n${t('f3')}: ${g('w_city')}\n${t('f4')}: ${p?pf(p,'ad'):t('fall')}\n${t('f5')}: ${g('w_qty')}${g('w_note')?'\n'+t('f6')+': '+g('w_note'):''}`;
+ if(wa()){openLink('https://wa.me/'+wa()+'?text='+encodeURIComponent(s));m.textContent=''}
+ else navigator.clipboard.writeText(s).then(()=>{m.className='msg ok';m.textContent=t('wcopy');openLink('https://www.instagram.com/nilea.ege/')},()=>{m.className='msg err';m.textContent=t('wcopy')})});
+function renderContact(){const n=wa();let a='';if(n)a+=`<a class="btn gold" href="https://wa.me/${esc(n)}" target="_blank" rel="noopener">WhatsApp</a>`;a+=`<a class="btn" href="https://www.instagram.com/nilea.ege/" target="_blank" rel="noopener">Instagram · @nilea.ege</a>`;$('#cacts').innerHTML=a;
+ let f=`<b>${t('n5')}</b>`;if(n)f+=`<a href="https://wa.me/${esc(n)}" target="_blank" rel="noopener">WhatsApp · <span dir="ltr">${esc(SET.whatsapp)}</span></a>`;if(SET.telefon)f+=`<span>${t('tel')}: <span dir="ltr">${esc(SET.telefon)}</span></span>`;if(SET.eposta)f+=`<span>${esc(SET.eposta)}</span>`;if(SET.adres)f+=`<span>${esc(SET.adres)}</span>`;if(!n&&!SET.telefon&&!SET.eposta)f+='<a href="https://www.instagram.com/nilea.ege/" target="_blank" rel="noopener">@nilea.ege</a>';$('#fcontact').innerHTML=f}
 
-/* ---------- drawers, menu, lightbox ---------- */
-function openD(s){$(s).classList.add('open');document.body.style.overflow='hidden'}
-function closeD(el){el.classList.remove('open');document.body.style.overflow=''}
-document.querySelectorAll('.drawer').forEach(d=>d.addEventListener('click',e=>{if(e.target.closest('[data-close]'))closeD(d)}));
-$('#cartBtn').onclick=$('#fcart').onclick=()=>{renderCart();openD('#cart')};
-$('#burger').onclick=()=>$('#mnav').classList.add('open');$('#mclose').onclick=()=>$('#mnav').classList.remove('open');
-$('#mnav').addEventListener('click',e=>{if(e.target.tagName==='A')$('#mnav').classList.remove('open')});
-let li=0;const gk=()=>GAL.map(g=>g[0]).filter(k=>MEDIA[k]);
-function showLb(i){const k=gk();if(!k.length)return;li=(i+k.length)%k.length;$('#lbi').src=MEDIA[k[li]];$('#lb').classList.add('open')}
-function closeLb(){$('#lb').classList.remove('open')}
-$('#strip').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showLb(Math.max(0,gk().indexOf(GAL[+b.dataset.i][0])))});
-$('#lbc').onclick=closeLb;$('#lbp').onclick=()=>showLb(li-1);$('#lbn').onclick=()=>showLb(li+1);$('#lb').addEventListener('click',e=>{if(e.target.id==='lb')closeLb()});
-addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelectorAll('.drawer.open').forEach(closeD);closeLb();$('#mnav').classList.remove('open')}if($('#lb').classList.contains('open')){if(e.key==='ArrowRight')showLb(li+1);if(e.key==='ArrowLeft')showLb(li-1)}});
-
-function renderContact(){
- const n=wa();let a='';if(n)a+=`<a class="btn solid" href="https://wa.me/${esc(n)}" target="_blank" rel="noopener">WhatsApp · <span style="direction:ltr">${esc(SET.whatsapp)}</span></a>`;
- a+=`<a class="btn" href="https://www.instagram.com/nilea.ege/" target="_blank" rel="noopener">Instagram · @nilea.ege</a>`;$('#cacts').innerHTML=a;
- let f='<li><a href="https://www.instagram.com/nilea.ege/" target="_blank" rel="noopener">Instagram · @nilea.ege</a></li>';
- if(n)f+=`<li><a href="https://wa.me/${esc(n)}" target="_blank" rel="noopener">WhatsApp · <span style="direction:ltr">${esc(SET.whatsapp)}</span></a></li>`;
- if(SET.telefon)f+=`<li>${t('tel')}: <span style="direction:ltr">${esc(SET.telefon)}</span></li>`;if(SET.eposta)f+=`<li>${esc(SET.eposta)}</li>`;if(SET.adres)f+=`<li>${esc(SET.adres)}</li>`;
- $('#fcontact').innerHTML=f;
-}
-
-/* ---------- motion ---------- */
-function route(){const ws=location.hash==='#toptan';document.body.classList.toggle('wsmode',ws);if(ws){scrollTo(0,0);document.querySelectorAll('#toptan .rv').forEach(e=>e.classList.add('in'))}else if(location.hash&&location.hash.length>1){const el=document.getElementById(location.hash.slice(1));if(el)requestAnimationFrame(()=>el.scrollIntoView())}}
+/* ---------------- sayfa yönlendirme + menü ---------------- */
+function route(){const ws=location.hash==='#toptan';const was=document.body.classList.contains('ws');document.body.classList.toggle('ws',ws);
+ if(ws)scrollTo(0,0);else if(was&&location.hash){const el=document.getElementById(location.hash.slice(1));if(el)requestAnimationFrame(()=>el.scrollIntoView())}}
 addEventListener('hashchange',route);route();
-const nav=$('#nav');const onS=()=>nav.classList.toggle('solid',scrollY>innerHeight*.55);addEventListener('scroll',onS,{passive:true});addEventListener('hashchange',onS);
-const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.12});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const mb=$('.menuBtn'),mn=$('#mnav');mb.addEventListener('click',()=>{const o=mn.hidden;mn.hidden=!o;mb.setAttribute('aria-expanded',o);$('#hd').classList.toggle('open',o)});
+mn.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mn.hidden=true;mb.setAttribute('aria-expanded',false);$('#hd').classList.remove('open')}));
 $('#yr').textContent=new Date().getFullYear();
+
+/* ---------------- başlat ---------------- */
 applyLang();
-
-/* ---------- data: files for everyone, db live for signed-in viewers ---------- */
-Promise.all([fetch('urunler.json').then(r=>r.json()).catch(()=>({})),fetch('medya.json').then(r=>r.json()).catch(()=>({}))]).then(([u,m])=>{
- (u.products||[]).forEach(p=>FILEP[p.id]=p);if(!PRODUCTS.length)PRODUCTS=u.products||[];
- SET=Object.assign({},u.settings||{},SET);MEDIA=Object.assign({},m||{},MEDIA);applyLang();
-});
-(async()=>{
- if(!window.claude)return;
- try{DB=await claude.use('db')}catch(e){}
- try{const U=await claude.use('user');if(U&&U.canEdit)CAN=!!(await U.canEdit())}catch(e){}
- try{ASSETS=CAN?await claude.use('assets'):null}catch(e){}
- if(!DB)return;
- DB.collection('media').onSnapshot(s=>{s.docs.forEach(d=>{const v=d.data();if(v&&okUrl(v.url))MEDIA[d.id]=v.url});applyMedia();renderProducts()},()=>{});
- DB.collection('products').onSnapshot(s=>{if(!s.empty){PRODUCTS=s.docs.map(d=>Object.assign({id:d.id},d.data()));renderProducts();renderCart();fillWsProducts();if($('#adm').classList.contains('open')&&tab==='p'&&!busy)renderAdm()}},()=>{});
- DB.doc('settings/main').onSnapshot(d=>{if(d.exists){SET=Object.assign({},SET,d.data());renderContact();renderProducts();renderCart()}},()=>{});
- if(CAN){$('#admslot').innerHTML='<button class="lnk" id="admOpen">Yönetim paneli</button>';$('#admOpen').onclick=()=>{renderAdm();openD('#adm')}}
-})();
-
-/* ---------- admin (Turkish only) ---------- */
-let tab='p',busy=false;
-$('#atabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tab=b.dataset.tab;$('#atabs').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));renderAdm()});
-function renderAdm(){
- const B=$('#admBody');
- if(tab==='p'){
-  B.innerHTML=`<p class="note" style="margin:14px 0 0">Fiyatı ve stok durumunu değiştirip <b>Kaydet</b>'e basın. Ürün adı ve açıklama değişiklikleri yalnızca Türkçe sürüme yansır.</p>`+sorted().map(p=>`
-  <div class="ap" data-id="${esc(p.id)}">
-   <div class="top"><b>${esc(p.ad)} · ${esc(p.hacim)}</b><span class="msg" data-msg></span></div>
-   <div class="stk">${[['var','Stokta var'],['az','Son ürünler'],['yok','Tükendi']].map(s=>`<button type="button" class="${s[0]} ${p.stok===s[0]?'on':''}" data-stk="${s[0]}">${s[1]}</button>`).join('')}</div>
-   <div class="r"><label class="fld">Fiyat (TL)<input type="number" step="1" min="0" inputmode="decimal" data-f="fiyat" value="${p.fiyat??''}" placeholder="Boş = Fiyat için yazın"></label><label class="fld">Eski fiyat (indirim)<input type="number" step="1" min="0" data-f="eskiFiyat" value="${p.eskiFiyat??''}"></label><label class="fld">Sıra<input type="number" data-f="sira" value="${p.sira??''}"></label></div>
-   <div class="r2"><label class="fld">Ürün adı<input data-f="ad" value="${esc(p.ad)}"></label><label class="fld">Hacim<input data-f="hacim" value="${esc(p.hacim)}"></label></div>
-   <label class="fld">Alt başlık<input data-f="alt" value="${esc(p.alt)}"></label>
-   <label class="fld">Açıklama<textarea rows="2" data-f="aciklama">${esc(p.aciklama)}</textarea></label>
-   <label class="fld">Kartla ödeme linki (iyzico / PayTR / banka — https://…)<input data-f="odemeLinki" value="${esc(p.odemeLinki||'')}" placeholder="Boş bırakılırsa buton görünmez"></label>
-   <div class="fld">Görsel<div class="thumbpick">${Object.keys(MEDIA).map(k=>`<button type="button" data-pick="${esc(k)}" class="${p.img===k||p.img===MEDIA[k]?'on':''}" aria-label="${esc(k)}"><img class="m" src="${esc(MEDIA[k])}" alt="" loading="lazy"></button>`).join('')||'<span class="note">Medya yok.</span>'}</div>
-    ${ASSETS?'<label class="note">ya da yeni fotoğraf yükle: <input type="file" accept="image/*" data-up></label>':''}</div>
-   <div class="mini"><button class="btn dark" data-save>Kaydet</button><button class="btn del" data-del>Ürünü sil</button></div>
-  </div>`).join('')+`<div style="padding:20px 0"><button class="btn" id="newP">+ Yeni ürün ekle</button></div>`;
- } else if(tab==='s'){
-  B.innerHTML=`<div class="ap"><p class="note">Siparişler ve toptan teklif talepleri WhatsApp numarasına gider. Numara boşsa müşteriler Instagram'a yönlendirilir.</p>
-   ${[['whatsapp','WhatsApp numarası','05xx xxx xx xx'],['telefon','Telefon',''],['eposta','E-posta',''],['adres','Adres',''],['kargoNotu','Kargo notu','']].map(f=>`<label class="fld">${f[1]}<input data-s="${f[0]}" value="${esc(SET[f[0]]||'')}" placeholder="${f[2]}"></label>`).join('')}
-   <div class="mini"><button class="btn dark" id="saveS">Kaydet</button><span class="msg" id="smsg"></span></div></div>`;
- } else {
-  const keys=['hero','grove1','label',...STEPK,...GAL.map(g=>g[0]),'prod1','prod2','harvest'].filter((v,i,a)=>a.indexOf(v)===i);
-  B.innerHTML=`<div class="ap"><p class="note">Sitedeki bir fotoğrafı değiştirmek için alanı seçip yeni fotoğrafı yükleyin.</p>
-   <label class="fld">Alan<select id="mkey">${keys.map(k=>`<option>${k}</option>`).join('')}</select></label>
-   ${ASSETS?'<label class="fld">Fotoğraf<input type="file" accept="image/*" id="mfile"></label>':'<p class="note">Yükleme için düzenleme yetkisi gerekir.</p>'}
-   <span class="msg" id="mmsg"></span></div>`;
- }
-}
-let seeded=false;
-async function seed(){if(seeded)return;const s=await DB.collection('products').get();if(s.empty){for(const p of PRODUCTS){const {id,...b}=p;await DB.doc('products/'+id).set(b)}}seeded=true}
-$('#admBody').addEventListener('click',async e=>{
- const ap=e.target.closest('.ap[data-id]');
- const sk=e.target.closest('[data-stk]');if(sk&&ap){ap.querySelectorAll('[data-stk]').forEach(b=>b.classList.toggle('on',b===sk));return}
- const pk=e.target.closest('[data-pick]');if(pk&&ap){ap.querySelectorAll('[data-pick]').forEach(b=>b.classList.toggle('on',b===pk));return}
- if(e.target.closest('[data-save]')&&ap){
-  const id=ap.dataset.id,old=PRODUCTS.find(p=>p.id===id)||{},g=f=>ap.querySelector(`[data-f="${f}"]`).value;
-  const num=v=>v===''?null:Math.max(0,+String(v).replace(',','.'));const sel=ap.querySelector('[data-pick].on');
-  const body={ad:g('ad').trim(),alt:g('alt').trim(),hacim:g('hacim').trim(),aciklama:g('aciklama').trim(),odemeLinki:(v=>v.startsWith('https://')?v:'')(g('odemeLinki').trim()),fiyat:num(g('fiyat')),eskiFiyat:num(g('eskiFiyat')),sira:+g('sira')||0,stok:ap.querySelector('[data-stk].on')?.dataset.stk||'var',img:ap._up||(sel?sel.dataset.pick:(old.img||'')),i18n:old.i18n||(FILEP[id]&&FILEP[id].i18n)||{}};
-  const m=ap.querySelector('[data-msg]');m.className='msg';m.textContent='Kaydediliyor…';busy=true;
-  try{await seed();await DB.doc('products/'+id).set(body);m.className='msg ok';m.textContent='Kaydedildi ✓'}catch(err){m.className='msg err';m.textContent='Kaydedilemedi'}busy=false;return}
- if(e.target.closest('[data-del]')&&ap){if(ap.dataset.conf!=='1'){ap.dataset.conf='1';e.target.textContent='Emin misiniz? Tekrar basın';return}
-  try{await seed();await DB.doc('products/'+ap.dataset.id).delete();PRODUCTS=PRODUCTS.filter(p=>p.id!==ap.dataset.id);renderProducts();renderAdm()}catch(err){}return}
- if(e.target.id==='newP'){const id='urun-'+Date.now().toString(36),p={ad:'Yeni ürün',alt:'Natürel Sızma Zeytinyağı',hacim:'',aciklama:'',fiyat:null,eskiFiyat:null,stok:'var',img:'',sira:PRODUCTS.length+1};
-  try{await seed();await DB.doc('products/'+id).set(p);PRODUCTS.push(Object.assign({id},p));renderAdm();renderProducts()}catch(err){}return}
- if(e.target.id==='saveS'){const b={};$('#admBody').querySelectorAll('[data-s]').forEach(i=>b[i.dataset.s]=i.value.trim());
-  try{await DB.doc('settings/main').set(b);SET=Object.assign({},SET,b);renderContact();renderCart();$('#smsg').className='msg ok';$('#smsg').textContent='Kaydedildi ✓'}catch(err){$('#smsg').className='msg err';$('#smsg').textContent='Kaydedilemedi'}}
-});
-$('#admBody').addEventListener('change',async e=>{
- if(e.target.matches('[data-up]')&&ASSETS){const ap=e.target.closest('.ap'),m=ap.querySelector('[data-msg]'),f=e.target.files[0];if(!f)return;m.textContent='Yükleniyor…';
-  try{const r=await ASSETS.upload(f);ap._up=r.url;m.className='msg ok';m.textContent="Fotoğraf yüklendi, Kaydet'e basın"}catch(err){m.className='msg err';m.textContent='Yüklenemedi'}}
- if(e.target.id==='mfile'&&ASSETS){const f=e.target.files[0];if(!f)return;const k=$('#mkey').value;$('#mmsg').textContent='Yükleniyor…';
-  try{const r=await ASSETS.upload(f);await DB.doc('media/'+k).set({url:r.url,id:r.id});MEDIA[k]=r.url;applyMedia();$('#mmsg').className='msg ok';$('#mmsg').textContent=k+' güncellendi ✓'}catch(err){$('#mmsg').className='msg err';$('#mmsg').textContent='Yüklenemedi'}}
-});
+fetch('urunler.json').then(r=>r.json()).then(u=>{P=[...(u.products||[])].sort((a,b)=>(a.sira||0)-(b.sira||0));SET=u.settings||{};applyLang()}).catch(()=>{});
+Promise.all(['tall_plate.png','tall_ink.png','tall_full.png'].map(load)).then(([p,i,f])=>{PLATE=p;INK=i;FULL=f;heroSpin=makeSpin($('#heroSpin'),true);storySpin=makeSpin($('#storySpin'),false)});
+requestAnimationFrame(loop);
 }
 </script>
-</body>
-</html>
+</body></html>

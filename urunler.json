@@ -1,109 +1,30 @@
 {
  "products": [
-  {
-   "id": "ozel-sise-500",
-   "ad": "İlk Hasat Özel Şişe",
-   "alt": "Natürel Sızma Zeytinyağı",
-   "hacim": "500 ml",
-   "aciklama": "2026 ilk hasat özel serisi. Sofranız ve hediyeleriniz için.",
-   "fiyat": 850,
-   "eskiFiyat": null,
-   "stok": "var",
-   "img": "prod2",
-   "sira": 1,
-   "i18n": {
-    "en": {
-     "ad": "First Harvest Special Bottle",
-     "alt": "Extra Virgin Olive Oil",
-     "aciklama": "2026 first-harvest special edition. For your table and for gifting."
-    },
-    "de": {
-     "ad": "Erste Ernte – Sonderflasche",
-     "alt": "Natives Olivenöl Extra",
-     "aciklama": "Sonderedition der ersten Ernte 2026. Für Ihren Tisch und als Geschenk."
-    },
-    "ru": {
-     "ad": "Первый урожай — особая бутылка",
-     "alt": "Оливковое масло Extra Virgin",
-     "aciklama": "Особая серия первого урожая 2026 года. Для стола и в подарок."
-    },
-    "ar": {
-     "ad": "الحصاد الأول — زجاجة خاصة",
-     "alt": "زيت زيتون بكر ممتاز",
-     "aciklama": "إصدار خاص من الحصاد الأول 2026. لمائدتك ولهداياك."
-    }
-   }
-  },
-  {
-   "id": "zeytinyagi-1l",
-   "ad": "Natürel Sızma Zeytinyağı",
-   "alt": "Memecik · Ayvalık · Gemlik",
-   "hacim": "1 L",
-   "aciklama": "Günlük sofranız için, kendi zeytinliklerimizden.",
-   "fiyat": 700,
-   "eskiFiyat": null,
-   "stok": "var",
-   "img": "bottle",
-   "sira": 2,
-   "i18n": {
-    "en": {
-     "ad": "Extra Virgin Olive Oil",
-     "aciklama": "For everyday cooking, from our own groves."
-    },
-    "de": {
-     "ad": "Natives Olivenöl Extra",
-     "aciklama": "Für die tägliche Küche, aus unseren eigenen Hainen."
-    },
-    "ru": {
-     "ad": "Оливковое масло Extra Virgin",
-     "alt": "Мемеджик · Айвалык · Гемлик",
-     "aciklama": "Для каждого дня — из наших собственных рощ."
-    },
-    "ar": {
-     "ad": "زيت زيتون بكر ممتاز",
-     "alt": "ميميجيك · أيفاليك · جملك",
-     "aciklama": "لمطبخك اليومي، من بساتيننا."
-    }
-   }
-  },
-  {
-   "id": "zeytinyagi-5l",
-   "ad": "Natürel Sızma Zeytinyağı",
-   "alt": "Memecik · Ayvalık · Gemlik",
-   "hacim": "5 L",
-   "aciklama": "Ev ve iş yerleri için ekonomik büyük boy.",
-   "fiyat": 4000,
-   "eskiFiyat": null,
-   "stok": "var",
-   "img": "harvest",
-   "sira": 3,
-   "i18n": {
-    "en": {
-     "ad": "Extra Virgin Olive Oil",
-     "aciklama": "Economical large size for homes and businesses."
-    },
-    "de": {
-     "ad": "Natives Olivenöl Extra",
-     "aciklama": "Günstige Großpackung für Haushalt und Gewerbe."
-    },
-    "ru": {
-     "ad": "Оливковое масло Extra Virgin",
-     "alt": "Мемеджик · Айвалык · Гемлик",
-     "aciklama": "Выгодный большой объём для дома и бизнеса."
-    },
-    "ar": {
-     "ad": "زيت زيتون بكر ممتاز",
-     "alt": "ميميجيك · أيفاليك · جملك",
-     "aciklama": "حجم كبير اقتصادي للمنازل والأعمال."
-    }
-   }
-  }
+  {"id": "ozel-seri", "ad": "Özel Seri", "tur": "Cam şişe", "hacim": "1 L", "aciklama": "2026 İlk Hasat, sınırlı seri", "fiyat": 700, "eskiFiyat": null, "stok": "var", "img": "tall_full.png", "shelfH": 420, "sira": 1,
+   "i18n": {"en": {"ad": "Special Edition", "tur": "Glass bottle", "aciklama": "2026 first harvest, limited edition"},
+            "de": {"ad": "Sonderedition", "tur": "Glasflasche", "aciklama": "Erste Ernte 2026, limitierte Edition"},
+            "ru": {"ad": "Особая серия", "tur": "Стеклянная бутылка", "aciklama": "Первый урожай 2026, ограниченная серия"},
+            "ar": {"ad": "إصدار خاص", "tur": "زجاجة", "aciklama": "الحصاد الأول 2026، إصدار محدود"}}},
+  {"id": "500-ml", "ad": "500 ml", "tur": "Cam şişe", "hacim": "500 ml", "aciklama": "Özel şişe, sofra ve hediye için", "fiyat": 850, "eskiFiyat": null, "stok": "var", "img": "square.png", "shelfH": 330, "sira": 2,
+   "i18n": {"en": {"ad": "500 ml", "tur": "Glass bottle", "aciklama": "Special bottle for the table and gifting"},
+            "de": {"ad": "500 ml", "tur": "Glasflasche", "aciklama": "Sonderflasche für Tisch und Geschenk"},
+            "ru": {"ad": "500 мл", "tur": "Стеклянная бутылка", "aciklama": "Особая бутылка для стола и в подарок"},
+            "ar": {"ad": "500 مل", "tur": "زجاجة", "aciklama": "زجاجة خاصة للمائدة والهدايا"}}},
+  {"id": "teneke", "ad": "Teneke", "tur": "Teneke kutu", "hacim": "", "aciklama": "Mutfakta uzun kullanım", "fiyat": null, "eskiFiyat": null, "stok": "var", "img": "tin.png", "shelfH": 200, "sira": 3,
+   "i18n": {"en": {"ad": "Tin", "tur": "Tin can", "aciklama": "For long use in the kitchen"},
+            "de": {"ad": "Dose", "tur": "Blechdose", "aciklama": "Für den langen Gebrauch in der Küche"},
+            "ru": {"ad": "Жестяная банка", "tur": "Жестяная банка", "aciklama": "Для долгого использования на кухне"},
+            "ar": {"ad": "علبة", "tur": "علبة معدنية", "aciklama": "للاستخدام الطويل في المطبخ"}}},
+  {"id": "5-l", "ad": "5 L", "tur": "Teneke kutu", "hacim": "5 L", "aciklama": "Kalabalık sofralar için", "fiyat": 4000, "eskiFiyat": null, "stok": "var", "img": "tin_big.png", "shelfH": 300, "sira": 4,
+   "i18n": {"en": {"ad": "5 L", "tur": "Tin can", "aciklama": "For big family tables"},
+            "de": {"ad": "5 L", "tur": "Blechdose", "aciklama": "Für große Tafeln"},
+            "ru": {"ad": "5 л", "tur": "Жестяная банка", "aciklama": "Для больших застолий"},
+            "ar": {"ad": "5 لتر", "tur": "علبة معدنية", "aciklama": "للموائد الكبيرة"}}},
+  {"id": "sabun", "ad": "Zeytinyağlı sabun", "tur": "Sabun", "hacim": "", "aciklama": "Sofradan banyoya", "fiyat": null, "eskiFiyat": null, "stok": "var", "img": "soap_band.png", "shelfH": 110, "sira": 5,
+   "i18n": {"en": {"ad": "Olive oil soap", "tur": "Soap", "aciklama": "From the table to the bath"},
+            "de": {"ad": "Olivenölseife", "tur": "Seife", "aciklama": "Vom Tisch ins Bad"},
+            "ru": {"ad": "Мыло на оливковом масле", "tur": "Мыло", "aciklama": "Со стола — в ванную"},
+            "ar": {"ad": "صابون زيت الزيتون", "tur": "صابون", "aciklama": "من المائدة إلى الحمّام"}}}
  ],
- "settings": {
-  "whatsapp": "",
-  "telefon": "",
-  "eposta": "",
-  "adres": "",
-  "kargoNotu": "Tüm siparişlerde kargo ücretsizdir; siparişleriniz özenle paketlenir."
- }
+ "settings": {"whatsapp": "", "telefon": "", "eposta": "", "adres": ""}
 }
