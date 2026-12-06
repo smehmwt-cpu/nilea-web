@@ -206,7 +206,8 @@ html[lang=ar] .row .f{letter-spacing:0}
 .assure div{border-top:1px solid var(--gold);padding-top:18px}
 .assure b{display:block;font:400 22px var(--hf);margin-bottom:4px}
 .assure span{color:var(--mute);font-size:14px}
-@media(max-width:900px){#collection .top{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:84px minmax(0,1fr);gap:12px 18px;padding:26px 0}.row::before{display:none}.row:hover h3{transform:none}
+@media(max-width:900px){#collection .top{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:84px minmax(0,1fr);gap:12px 18px;padding:26px 0}.row::before{inset:0 -20px}.row:hover h3{transform:none}
+ .rthumb img{transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .8s}.row.on .rthumb img{transform:translateY(-10px) scale(1.14) rotate(-4deg);filter:drop-shadow(0 14px 12px rgba(46,49,39,.3))}.row.on h3{transform:translateX(6px)!important}
  .rthumb{display:flex;grid-row:1 / span 4;grid-column:1;height:124px;align-items:flex-end;justify-content:center;background:radial-gradient(closest-side,#F3EDE2,transparent)}.rthumb img{max-height:100%;max-width:100%;object-fit:contain}
  .row>div:not(.rthumb){grid-column:2}.pr{flex-direction:row;align-items:center;justify-content:space-between;width:100%}.assure{grid-template-columns:minmax(0,1fr)}}
 @media (hover:none){#hoverImg{display:none}}
@@ -229,11 +230,11 @@ html[lang=ar] .row .f{letter-spacing:0}
 .prod{position:absolute;bottom:16%;display:flex;flex-direction:column;align-items:center;will-change:transform}
 .prod img{filter:drop-shadow(0 24px 18px rgba(0,0,0,.55))}
 .prod span{margin-top:18px;font:500 12px var(--bf);letter-spacing:.14em;text-transform:uppercase;color:#bdb8a8;white-space:nowrap}
-@media(max-width:860px){#family .top{grid-template-columns:minmax(0,1fr)}#family .top p{justify-self:start}.shelf{height:46vh}}
+@media(max-width:860px){#family .top{grid-template-columns:minmax(0,1fr)}#family .top p{justify-self:start}.shelfwrap{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.shelfwrap::-webkit-scrollbar{display:none}.shelf{width:920px;height:440px}}
 </style>
 <section id="family" class="dark">
   <div class="wrap top"><div><div class="eyebrow" data-r data-t="fe">Ürün ailesi</div><h2 data-r style="margin-top:16px" data-th="fh">Bir zeytin ağacı,<br>her sofraya bir boy.</h2></div><p data-r data-t="fp">Cam şişeden tenekeye, aynı Ege bahçesinin ürünü.</p></div>
-  <div class="shelf" id="shelf"><div class="floor"></div><div class="glow"></div></div>
+  <div class="shelfwrap" id="shelfwrap"><div class="shelf" id="shelf"><div class="floor"></div><div class="glow"></div></div></div>
 </section>
 
 <style>
@@ -442,7 +443,7 @@ function openQV(p){setHover(-1);$('#qvBody').innerHTML=`<div class="qvi"><img sr
 /* ---------------- raf ---------------- */
 const shelf=$('#shelf');let pEls=[];
 function renderShelf(){pEls.forEach(d=>d.remove());pEls=P.filter(p=>p.raf>0).sort((a,b)=>a.raf-b.raf).map(p=>{const d=document.createElement('div');d.className='prod';d.innerHTML=`<img src="${esc(p.img)}" alt="" style="height:${+p.shelfH||300}px"><span>${esc(pf(p,'ad'))}</span>`;shelf.appendChild(d);return d})}
-function layoutShelf(){const n=pEls.length;if(!n)return;const W=shelf.clientWidth,r=shelf.getBoundingClientRect(),k=RM?1:ss(innerHeight,innerHeight*.25,r.top),sc=innerWidth<860?W/1100:Math.min(1,W/1300);
+function layoutShelf(){const n=pEls.length;if(!n)return;const W=shelf.clientWidth,r=shelf.getBoundingClientRect(),k=RM?1:ss(innerHeight,innerHeight*.25,r.top),sc=innerWidth<860?.8:Math.min(1,W/1300);
  pEls.forEach((d,i)=>{const x=n>1?.1+.8*i/(n-1):.5,c=Math.abs(i-(n-1)/2),z=60-c*55,dx=(mx-.5)*(z+140)*.18,o=c/((n-1)/2||1),lift=(1-ss(.12*o,.12*o+.55,k))*60;d.style.left='0';d.style.transformOrigin='bottom center';d.style.transform=`translate3d(calc(${x*W}px - 50%),${lift}px,${z}px) rotateY(${(mx-.5)*-6}deg) translateX(${dx}px) scale(${sc})`;d.style.opacity=ss(.1*o,.1*o+.4,k)})}
 
 /* ---------------- dönen şişe ---------------- */
@@ -467,8 +468,15 @@ let heroSpin=()=>{},storySpin=()=>{};
 /* ---------------- kare döngüsü ---------------- */
 let mx=.5,cx=innerWidth*.5,cy=innerHeight*.5,hx=cx,hy=cy;const T0=performance.now();
 addEventListener('mousemove',e=>{cx=e.clientX;cy=e.clientY;mx=cx/innerWidth});
+const TOUCH=matchMedia('(hover: none)').matches||innerWidth<=900;let shelfTouched=false;
+
+$('#shelfwrap').addEventListener('touchstart',()=>shelfTouched=true,{passive:true});
+$('#shelfwrap').addEventListener('pointerdown',()=>shelfTouched=true);
 const revs=[...document.querySelectorAll('[data-r]')];
 function frame(){const tm=(performance.now()-T0)/1000,sy=scrollY,vh=innerHeight,ws=document.body.classList.contains('ws');
+ if(TOUCH&&!RM&&!ws){mx=.5+.2*Math.sin(tm*.55);
+  let best=-1,bd=1e9;rows.forEach((r,i)=>{if(r.hidden)return;const b=r.getBoundingClientRect(),d=Math.abs(b.top+b.height/2-vh*.5);if(d<bd&&d<vh*.32){bd=d;best=i}});setHover(best);
+  const sw=$('#shelfwrap');if(!shelfTouched&&sw.scrollWidth>sw.clientWidth){const range=sw.scrollWidth-sw.clientWidth;sw.scrollLeft=range/2+Math.sin(tm*.35)*range/2}}
  $('#hd').classList.toggle('solid',ws?sy>vh*.3:sy>vh*.85);
  if(!ws){
  if(sy<vh*1.2){$('#heroBg').style.transform=`scale(${1.06-.05*Math.min(1,tm/30)}) translate3d(${(mx-.5)*-14}px,${sy*.25}px,0)`;
@@ -476,7 +484,7 @@ function frame(){const tm=(performance.now()-T0)/1000,sy=scrollY,vh=innerHeight,
  const st=$('#story'),top=st.offsetTop,H=st.offsetHeight-vh,p=clamp((sy-top)/H,0,1);
  if(sy>top-vh&&sy<top+H+vh){storySpin(p*Math.PI*2.4,1+.1*ss(.08,.2,p)*(1-ss(.86,.98,p)),-.5);
   [[.1,.3],[.3,.5],[.5,.7],[.7,.9]].forEach(([a,b],i)=>{const k=ss(a,a+.05,p)*(1-ss(b-.04,b,p)),el=document.getElementById('c'+(i+1));el.style.opacity=k;el.style.transform=`translate3d(0,${(1-k)*24}px,0)`;el.querySelector('.ln').style.transform=`scaleX(${k})`;document.querySelectorAll('.prog b')[i].style.transform=`scaleX(${clamp((p-a)/(b-a),0,1)})`})}
- const oi=$('#originImg'),or=oi.parentElement.getBoundingClientRect();if(innerWidth>860)oi.style.transform=`translate3d(0,${or.top*-.1}px,0)`;else oi.style.transform='';
+ const oi=$('#originImg'),or=oi.parentElement.getBoundingClientRect();if(innerWidth>860)oi.style.transform=`translate3d(0,${or.top*-.1}px,0)`;else oi.style.transform=`translate3d(0,${clamp(or.top*-.06,-40,40)}px,0) scale(1.14)`;
  const ti=$('#tableImg'),tr=ti.parentElement.getBoundingClientRect();ti.style.transform=`translate3d(0,${tr.top*-.08}px,0) scale(1.04)`;
  const gr=$('#gallery').getBoundingClientRect(),strip=$('#strip'),maxX=Math.max(0,strip.scrollWidth-innerWidth+80);strip.style.transform=`translate3d(${-clamp((vh-gr.top)/(vh+gr.height),0,1)*maxX}px,0,0)`;
  layoutShelf();
