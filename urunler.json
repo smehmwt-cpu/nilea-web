@@ -1,30 +1,262 @@
 {
  "products": [
-  {"id": "ozel-seri", "ad": "Özel Seri", "tur": "Cam şişe", "hacim": "1 L", "aciklama": "2026 İlk Hasat, sınırlı seri", "fiyat": 700, "eskiFiyat": null, "stok": "var", "img": "tall_full.png", "shelfH": 420, "sira": 1,
-   "i18n": {"en": {"ad": "Special Edition", "tur": "Glass bottle", "aciklama": "2026 first harvest, limited edition"},
-            "de": {"ad": "Sonderedition", "tur": "Glasflasche", "aciklama": "Erste Ernte 2026, limitierte Edition"},
-            "ru": {"ad": "Особая серия", "tur": "Стеклянная бутылка", "aciklama": "Первый урожай 2026, ограниченная серия"},
-            "ar": {"ad": "إصدار خاص", "tur": "زجاجة", "aciklama": "الحصاد الأول 2026، إصدار محدود"}}},
-  {"id": "500-ml", "ad": "500 ml", "tur": "Cam şişe", "hacim": "500 ml", "aciklama": "Özel şişe, sofra ve hediye için", "fiyat": 850, "eskiFiyat": null, "stok": "var", "img": "square.png", "shelfH": 330, "sira": 2,
-   "i18n": {"en": {"ad": "500 ml", "tur": "Glass bottle", "aciklama": "Special bottle for the table and gifting"},
-            "de": {"ad": "500 ml", "tur": "Glasflasche", "aciklama": "Sonderflasche für Tisch und Geschenk"},
-            "ru": {"ad": "500 мл", "tur": "Стеклянная бутылка", "aciklama": "Особая бутылка для стола и в подарок"},
-            "ar": {"ad": "500 مل", "tur": "زجاجة", "aciklama": "زجاجة خاصة للمائدة والهدايا"}}},
-  {"id": "teneke", "ad": "Teneke", "tur": "Teneke kutu", "hacim": "", "aciklama": "Mutfakta uzun kullanım", "fiyat": null, "eskiFiyat": null, "stok": "var", "img": "tin.png", "shelfH": 200, "sira": 3,
-   "i18n": {"en": {"ad": "Tin", "tur": "Tin can", "aciklama": "For long use in the kitchen"},
-            "de": {"ad": "Dose", "tur": "Blechdose", "aciklama": "Für den langen Gebrauch in der Küche"},
-            "ru": {"ad": "Жестяная банка", "tur": "Жестяная банка", "aciklama": "Для долгого использования на кухне"},
-            "ar": {"ad": "علبة", "tur": "علبة معدنية", "aciklama": "للاستخدام الطويل في المطبخ"}}},
-  {"id": "5-l", "ad": "5 L", "tur": "Teneke kutu", "hacim": "5 L", "aciklama": "Kalabalık sofralar için", "fiyat": 4000, "eskiFiyat": null, "stok": "var", "img": "tin_big.png", "shelfH": 300, "sira": 4,
-   "i18n": {"en": {"ad": "5 L", "tur": "Tin can", "aciklama": "For big family tables"},
-            "de": {"ad": "5 L", "tur": "Blechdose", "aciklama": "Für große Tafeln"},
-            "ru": {"ad": "5 л", "tur": "Жестяная банка", "aciklama": "Для больших застолий"},
-            "ar": {"ad": "5 لتر", "tur": "علبة معدنية", "aciklama": "للموائد الكبيرة"}}},
-  {"id": "sabun", "ad": "Zeytinyağlı sabun", "tur": "Sabun", "hacim": "", "aciklama": "Sofradan banyoya", "fiyat": null, "eskiFiyat": null, "stok": "var", "img": "soap_band.png", "shelfH": 110, "sira": 5,
-   "i18n": {"en": {"ad": "Olive oil soap", "tur": "Soap", "aciklama": "From the table to the bath"},
-            "de": {"ad": "Olivenölseife", "tur": "Seife", "aciklama": "Vom Tisch ins Bad"},
-            "ru": {"ad": "Мыло на оливковом масле", "tur": "Мыло", "aciklama": "Со стола — в ванную"},
-            "ar": {"ad": "صابون زيت الزيتون", "tur": "صابون", "aciklama": "من المائدة إلى الحمّام"}}}
+  {
+   "id": "cam-500",
+   "ad": "Cam şişe 500 ml",
+   "tur": "Özel Seri · 2026 İlk Hasat",
+   "hacim": "",
+   "aciklama": "Köşeli cam şişe; sofra ve hediye için.",
+   "fiyat": 850,
+   "eskiFiyat": null,
+   "stok": "var",
+   "img": "square.png",
+   "shelfH": 330,
+   "sira": 1,
+   "raf": 2,
+   "i18n": {
+    "en": {
+     "ad": "Glass bottle 500 ml",
+     "tur": "Special Edition · 2026 first harvest",
+     "aciklama": "Square glass bottle for the table and gifting."
+    },
+    "de": {
+     "ad": "Glasflasche 500 ml",
+     "tur": "Sonderedition · Erste Ernte 2026",
+     "aciklama": "Eckige Glasflasche für Tisch und Geschenk."
+    },
+    "ru": {
+     "ad": "Стеклянная бутылка 500 мл",
+     "tur": "Особая серия · урожай 2026",
+     "aciklama": "Квадратная бутылка — для стола и в подарок."
+    },
+    "ar": {
+     "ad": "زجاجة 500 مل",
+     "tur": "إصدار خاص · حصاد 2026",
+     "aciklama": "زجاجة مربعة للمائدة والهدايا."
+    }
+   }
+  },
+  {
+   "id": "cam-1l",
+   "ad": "Cam şişe 1 L",
+   "tur": "Özel Seri · 2026 İlk Hasat",
+   "hacim": "",
+   "aciklama": "Uzun cam şişe; her gün sofrada.",
+   "fiyat": 700,
+   "eskiFiyat": null,
+   "stok": "var",
+   "img": "tall_full.png",
+   "shelfH": 420,
+   "sira": 2,
+   "raf": 3,
+   "i18n": {
+    "en": {
+     "ad": "Glass bottle 1 L",
+     "tur": "Special Edition · 2026 first harvest",
+     "aciklama": "Tall glass bottle for every day."
+    },
+    "de": {
+     "ad": "Glasflasche 1 L",
+     "tur": "Sonderedition · Erste Ernte 2026",
+     "aciklama": "Hohe Glasflasche für jeden Tag."
+    },
+    "ru": {
+     "ad": "Стеклянная бутылка 1 л",
+     "tur": "Особая серия · урожай 2026",
+     "aciklama": "Высокая бутылка на каждый день."
+    },
+    "ar": {
+     "ad": "زجاجة 1 لتر",
+     "tur": "إصدار خاص · حصاد 2026",
+     "aciklama": "زجاجة طويلة للاستخدام اليومي."
+    }
+   }
+  },
+  {
+   "id": "teneke-500",
+   "ad": "Teneke 500 ml",
+   "tur": "Natürel sızma zeytinyağı",
+   "hacim": "",
+   "aciklama": "Küçük teneke; denemek ve hediye için.",
+   "fiyat": null,
+   "eskiFiyat": null,
+   "stok": "var",
+   "img": "tin.png",
+   "shelfH": 200,
+   "sira": 3,
+   "raf": 5,
+   "i18n": {
+    "en": {
+     "ad": "Tin 500 ml",
+     "tur": "Extra virgin olive oil",
+     "aciklama": "Small tin to try or to give."
+    },
+    "de": {
+     "ad": "Dose 500 ml",
+     "tur": "Natives Olivenöl extra",
+     "aciklama": "Kleine Dose zum Probieren und Verschenken."
+    },
+    "ru": {
+     "ad": "Жестяная банка 500 мл",
+     "tur": "Оливковое масло extra virgin",
+     "aciklama": "Маленькая банка — попробовать или подарить."
+    },
+    "ar": {
+     "ad": "علبة 500 مل",
+     "tur": "زيت زيتون بكر ممتاز",
+     "aciklama": "علبة صغيرة للتجربة أو الإهداء."
+    }
+   }
+  },
+  {
+   "id": "teneke-1l",
+   "ad": "Teneke 1 L",
+   "tur": "Natürel sızma zeytinyağı",
+   "hacim": "",
+   "aciklama": "Işık almayan teneke, mutfakta uzun kullanım.",
+   "fiyat": null,
+   "eskiFiyat": null,
+   "stok": "var",
+   "img": "tin_1l.png",
+   "shelfH": 290,
+   "sira": 4,
+   "raf": 4,
+   "i18n": {
+    "en": {
+     "ad": "Tin 1 L",
+     "tur": "Extra virgin olive oil",
+     "aciklama": "Light-proof tin for long use in the kitchen."
+    },
+    "de": {
+     "ad": "Dose 1 L",
+     "tur": "Natives Olivenöl extra",
+     "aciklama": "Lichtdichte Dose für den langen Küchengebrauch."
+    },
+    "ru": {
+     "ad": "Жестяная банка 1 л",
+     "tur": "Оливковое масло extra virgin",
+     "aciklama": "Банка без доступа света — надолго на кухне."
+    },
+    "ar": {
+     "ad": "علبة 1 لتر",
+     "tur": "زيت زيتون بكر ممتاز",
+     "aciklama": "علبة تحجب الضوء للاستخدام الطويل في المطبخ."
+    }
+   }
+  },
+  {
+   "id": "teneke-3l",
+   "ad": "Teneke 3 L",
+   "tur": "Natürel sızma zeytinyağı",
+   "hacim": "",
+   "aciklama": "Kalabalık sofralar için.",
+   "fiyat": null,
+   "eskiFiyat": null,
+   "stok": "var",
+   "img": "tin_big.png",
+   "shelfH": 320,
+   "sira": 5,
+   "raf": 1,
+   "i18n": {
+    "en": {
+     "ad": "Tin 3 L",
+     "tur": "Extra virgin olive oil",
+     "aciklama": "For big family tables."
+    },
+    "de": {
+     "ad": "Dose 3 L",
+     "tur": "Natives Olivenöl extra",
+     "aciklama": "Für große Tafeln."
+    },
+    "ru": {
+     "ad": "Жестяная банка 3 л",
+     "tur": "Оливковое масло extra virgin",
+     "aciklama": "Для больших застолий."
+    },
+    "ar": {
+     "ad": "علبة 3 لتر",
+     "tur": "زيت زيتون بكر ممتاز",
+     "aciklama": "للموائد الكبيرة."
+    }
+   }
+  },
+  {
+   "id": "teneke-5l",
+   "ad": "Teneke 5 L",
+   "tur": "Natürel sızma zeytinyağı",
+   "hacim": "",
+   "aciklama": "Ev ve iş yerleri için ekonomik boy.",
+   "fiyat": 4000,
+   "eskiFiyat": null,
+   "stok": "var",
+   "img": "tin_big.png",
+   "shelfH": 340,
+   "sira": 6,
+   "raf": 0,
+   "i18n": {
+    "en": {
+     "ad": "Tin 5 L",
+     "tur": "Extra virgin olive oil",
+     "aciklama": "Economical size for homes and businesses."
+    },
+    "de": {
+     "ad": "Dose 5 L",
+     "tur": "Natives Olivenöl extra",
+     "aciklama": "Günstige Größe für Haushalt und Gewerbe."
+    },
+    "ru": {
+     "ad": "Жестяная банка 5 л",
+     "tur": "Оливковое масло extra virgin",
+     "aciklama": "Выгодный объём для дома и бизнеса."
+    },
+    "ar": {
+     "ad": "علبة 5 لتر",
+     "tur": "زيت زيتون بكر ممتاز",
+     "aciklama": "حجم اقتصادي للمنازل والأعمال."
+    }
+   }
+  },
+  {
+   "id": "sabun",
+   "ad": "Zeytinyağlı sabun",
+   "tur": "Yakında",
+   "hacim": "",
+   "aciklama": "Sofradan banyoya: zeytinyağlı sabun.",
+   "fiyat": null,
+   "eskiFiyat": null,
+   "stok": "yakinda",
+   "img": "soap_band.png",
+   "shelfH": 110,
+   "sira": 7,
+   "raf": 6,
+   "i18n": {
+    "en": {
+     "ad": "Olive oil soap",
+     "tur": "Coming soon",
+     "aciklama": "From the table to the bath: olive oil soap."
+    },
+    "de": {
+     "ad": "Olivenölseife",
+     "tur": "Demnächst",
+     "aciklama": "Vom Tisch ins Bad: Seife mit Olivenöl."
+    },
+    "ru": {
+     "ad": "Мыло на оливковом масле",
+     "tur": "Скоро",
+     "aciklama": "Со стола — в ванную: мыло на оливковом масле."
+    },
+    "ar": {
+     "ad": "صابون زيت الزيتون",
+     "tur": "قريبًا",
+     "aciklama": "من المائدة إلى الحمّام: صابون بزيت الزيتون."
+    }
+   }
+  }
  ],
- "settings": {"whatsapp": "", "telefon": "", "eposta": "", "adres": ""}
+ "settings": {
+  "whatsapp": "",
+  "telefon": "",
+  "eposta": "",
+  "adres": ""
+ }
 }
