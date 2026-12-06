@@ -1,0 +1,109 @@
+{
+ "products": [
+  {
+   "id": "ozel-sise-500",
+   "ad": "İlk Hasat Özel Şişe",
+   "alt": "Natürel Sızma Zeytinyağı",
+   "hacim": "500 ml",
+   "aciklama": "2026 ilk hasat özel serisi. Sofranız ve hediyeleriniz için.",
+   "fiyat": 850,
+   "eskiFiyat": null,
+   "stok": "var",
+   "img": "prod2",
+   "sira": 1,
+   "i18n": {
+    "en": {
+     "ad": "First Harvest Special Bottle",
+     "alt": "Extra Virgin Olive Oil",
+     "aciklama": "2026 first-harvest special edition. For your table and for gifting."
+    },
+    "de": {
+     "ad": "Erste Ernte – Sonderflasche",
+     "alt": "Natives Olivenöl Extra",
+     "aciklama": "Sonderedition der ersten Ernte 2026. Für Ihren Tisch und als Geschenk."
+    },
+    "ru": {
+     "ad": "Первый урожай — особая бутылка",
+     "alt": "Оливковое масло Extra Virgin",
+     "aciklama": "Особая серия первого урожая 2026 года. Для стола и в подарок."
+    },
+    "ar": {
+     "ad": "الحصاد الأول — زجاجة خاصة",
+     "alt": "زيت زيتون بكر ممتاز",
+     "aciklama": "إصدار خاص من الحصاد الأول 2026. لمائدتك ولهداياك."
+    }
+   }
+  },
+  {
+   "id": "zeytinyagi-1l",
+   "ad": "Natürel Sızma Zeytinyağı",
+   "alt": "Memecik · Ayvalık · Gemlik",
+   "hacim": "1 L",
+   "aciklama": "Günlük sofranız için, kendi zeytinliklerimizden.",
+   "fiyat": 700,
+   "eskiFiyat": null,
+   "stok": "var",
+   "img": "bottle",
+   "sira": 2,
+   "i18n": {
+    "en": {
+     "ad": "Extra Virgin Olive Oil",
+     "aciklama": "For everyday cooking, from our own groves."
+    },
+    "de": {
+     "ad": "Natives Olivenöl Extra",
+     "aciklama": "Für die tägliche Küche, aus unseren eigenen Hainen."
+    },
+    "ru": {
+     "ad": "Оливковое масло Extra Virgin",
+     "alt": "Мемеджик · Айвалык · Гемлик",
+     "aciklama": "Для каждого дня — из наших собственных рощ."
+    },
+    "ar": {
+     "ad": "زيت زيتون بكر ممتاز",
+     "alt": "ميميجيك · أيفاليك · جملك",
+     "aciklama": "لمطبخك اليومي، من بساتيننا."
+    }
+   }
+  },
+  {
+   "id": "zeytinyagi-5l",
+   "ad": "Natürel Sızma Zeytinyağı",
+   "alt": "Memecik · Ayvalık · Gemlik",
+   "hacim": "5 L",
+   "aciklama": "Ev ve iş yerleri için ekonomik büyük boy.",
+   "fiyat": 4000,
+   "eskiFiyat": null,
+   "stok": "var",
+   "img": "harvest",
+   "sira": 3,
+   "i18n": {
+    "en": {
+     "ad": "Extra Virgin Olive Oil",
+     "aciklama": "Economical large size for homes and businesses."
+    },
+    "de": {
+     "ad": "Natives Olivenöl Extra",
+     "aciklama": "Günstige Großpackung für Haushalt und Gewerbe."
+    },
+    "ru": {
+     "ad": "Оливковое масло Extra Virgin",
+     "alt": "Мемеджик · Айвалык · Гемлик",
+     "aciklama": "Выгодный большой объём для дома и бизнеса."
+    },
+    "ar": {
+     "ad": "زيت زيتون بكر ممتاز",
+     "alt": "ميميجيك · أيفاليك · جملك",
+     "aciklama": "حجم كبير اقتصادي للمنازل والأعمال."
+    }
+   }
+  }
+ ],
+ "settings": {
+  "whatsapp": "",
+  "telefon": "",
+  "eposta": "",
+  "adres": "",
+  "kargoNotu": "Tüm siparişlerde kargo ücretsizdir; siparişleriniz özenle paketlenir."
+ }
+}
