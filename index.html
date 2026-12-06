@@ -87,13 +87,10 @@ header.open .icon,header.open .lang{color:var(--ink)!important}header.open{backg
 <main id="home">
 <style>
 #hero{position:relative;height:100vh;min-height:640px;background:var(--night);color:var(--linen);overflow:hidden}
-#hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:22% center;will-change:transform;background:#2a2418 url(hero-poster.jpg) center/cover}
-#hero .veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,26,17,.78) 0%,rgba(22,26,17,.45) 34%,rgba(22,26,17,0) 62%),linear-gradient(180deg,rgba(22,26,17,.55),rgba(22,26,17,0) 26%,rgba(22,26,17,0) 62%,rgba(22,26,17,.6))}
-html[dir=rtl] #hero .veil{background:linear-gradient(270deg,rgba(22,26,17,.78) 0%,rgba(22,26,17,.45) 34%,rgba(22,26,17,0) 62%),linear-gradient(180deg,rgba(22,26,17,.55),rgba(22,26,17,0) 26%,rgba(22,26,17,0) 62%,rgba(22,26,17,.6))}
-@media(max-width:860px){#hero .bg{object-position:center 30%}#hero .veil{background:linear-gradient(180deg,rgba(22,26,17,.5),rgba(22,26,17,0) 18%,rgba(22,26,17,.4) 40%,rgba(22,26,17,.93) 62%)!important}}
+#hero .bg{position:absolute;inset:-4%;background:url(hero_bg.jpg) center/cover;will-change:transform}
+#hero .veil{position:absolute;inset:0;background:radial-gradient(70% 80% at 68% 50%,rgba(22,26,17,0) 0%,rgba(22,26,17,.55) 60%,rgba(22,26,17,.92) 100%),linear-gradient(180deg,rgba(22,26,17,.5),rgba(22,26,17,0) 30%,rgba(22,26,17,.65))}
 #heroSpin{position:absolute;inset-inline-end:6vw;top:9vh;width:min(46vw,640px);height:84vh}
-#hero .txt{position:absolute;inset-inline-start:clamp(20px,5vw,72px);bottom:clamp(40px,9vh,96px);max-width:min(600px,40vw)}
-#hero h1{font-size:clamp(44px,6.2vw,96px)}
+#hero .txt{position:absolute;inset-inline-start:clamp(20px,5vw,72px);bottom:clamp(40px,9vh,96px);max-width:min(760px,56vw)}
 #hero h1{margin:20px 0 26px}#hero h1 i{color:var(--goldL)}
 html[lang=ar] #hero h1 i{font-style:normal}
 #hero p{color:#d9d4c4;margin-bottom:22px}
@@ -102,7 +99,8 @@ html[dir=rtl] .scrollHint{right:auto;left:clamp(20px,4vw,48px)}
 @media(max-width:860px){#heroSpin{inset-inline-end:auto;left:50%;transform:translateX(-50%);top:11vh;width:86vw;height:42vh}#hero .txt{max-width:none;inset-inline-end:20px}}
 </style>
 <section id="hero">
-  <video class="bg" id="heroBg" autoplay muted loop playsinline preload="auto" poster="hero-poster.jpg" aria-label="Nilea: zeytinler ve yağ şişeye dönüşüyor"></video><div class="veil"></div>
+  <div class="bg" id="heroBg"></div><div class="veil"></div>
+  <canvas id="heroSpin" aria-label="Nilea Özel Seri"></canvas>
   <div class="txt">
     <div class="eyebrow" data-t="eb">2026 İlk Hasat · Özel Seri</div>
     <h1 data-th="h1">Ege’den sofraya,<br><i>damla damla.</i></h1>
@@ -481,7 +479,8 @@ function frame(){const tm=(performance.now()-T0)/1000,sy=scrollY,vh=innerHeight,
   const sw=$('#shelfwrap');if(!shelfTouched&&sw.scrollWidth>sw.clientWidth){const range=sw.scrollWidth-sw.clientWidth;sw.scrollLeft=range/2+Math.sin(tm*.35)*range/2}}
  $('#hd').classList.toggle('solid',ws?sy>vh*.3:sy>vh*.85);
  if(!ws){
- if(sy<vh*1.2){$('#heroBg').style.transform=`translate3d(0,${sy*.25}px,0) scale(1.02)`}
+ if(sy<vh*1.2){$('#heroBg').style.transform=`scale(${1.06-.05*Math.min(1,tm/30)}) translate3d(${(mx-.5)*-14}px,${sy*.25}px,0)`;
+  const cv=$('#heroSpin');cv.style.transform=(innerWidth<860?'translateX(-50%) ':'')+`translate3d(0,${sy*-.12}px,0)`;heroSpin(RM?0:tm*.45,1,-.6)}
  const st=$('#story'),top=st.offsetTop,H=st.offsetHeight-vh,p=clamp((sy-top)/H,0,1);
  if(sy>top-vh&&sy<top+H+vh){storySpin(p*Math.PI*2.4,1+.1*ss(.08,.2,p)*(1-ss(.86,.98,p)),-.5);
   [[.1,.3],[.3,.5],[.5,.7],[.7,.9]].forEach(([a,b],i)=>{const k=ss(a,a+.05,p)*(1-ss(b-.04,b,p)),el=document.getElementById('c'+(i+1));el.style.opacity=k;el.style.transform=`translate3d(0,${(1-k)*24}px,0)`;el.querySelector('.ln').style.transform=`scaleX(${k})`;document.querySelectorAll('.prog b')[i].style.transform=`scaleX(${clamp((p-a)/(b-a),0,1)})`})}
@@ -536,8 +535,7 @@ $('#yr').textContent=new Date().getFullYear();
 /* ---------------- başlat ---------------- */
 applyLang();
 fetch('urunler.json').then(r=>r.json()).then(u=>{P=[...(u.products||[])].sort((a,b)=>(a.sira||0)-(b.sira||0));SET=u.settings||{};applyLang()}).catch(()=>{});
-Promise.all(['tall_plate.png','tall_ink.png','tall_full.png'].map(load)).then(([p,i,f])=>{PLATE=p;INK=i;FULL=f;storySpin=makeSpin($('#storySpin'),false)});
-{const v=$('#heroBg');v.src=innerWidth<=860?'hero-m.mp4':'hero.mp4';if(RM){v.removeAttribute('autoplay');v.pause()}else{const pl=v.play();if(pl&&pl.catch)pl.catch(()=>{})}}
+Promise.all(['tall_plate.png','tall_ink.png','tall_full.png'].map(load)).then(([p,i,f])=>{PLATE=p;INK=i;FULL=f;heroSpin=makeSpin($('#heroSpin'),true);storySpin=makeSpin($('#storySpin'),false)});
 requestAnimationFrame(loop);
 }
 </script>
